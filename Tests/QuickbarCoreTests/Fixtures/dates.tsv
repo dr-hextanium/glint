@@ -1,0 +1,535 @@
+# difference
+02/02/08 - today	18 years 10 months 3 weeks 5 days	Python datetime
+today - 02/02/08	18 years 10 months 3 weeks 5 days	Python datetime
+02/02/2008 to today	18 years 10 months 3 weeks 5 days	Python datetime
+from 02/02/08 to today	18 years 10 months 3 weeks 5 days	Python datetime
+between feb 2 2008 and today	18 years 10 months 3 weeks 5 days	Python datetime
+difference between 02/02/08 and today	18 years 10 months 3 weeks 5 days	Python datetime
+time between 2008-02-02 and now	18 years 10 months 3 weeks 5 days	Python datetime
+how long from 02.02.2008 to today	18 years 10 months 3 weeks 5 days	Python datetime
+02-02-2008 until today	18 years 10 months 3 weeks 5 days	Python datetime
+2/2/08-today	18 years 10 months 3 weeks 5 days	Python datetime
+02/02/08 − today	18 years 10 months 3 weeks 5 days	Python datetime
+february 2nd, 2008 - today	18 years 10 months 3 weeks 5 days	Python datetime
+2nd of february 2008 - today	18 years 10 months 3 weeks 5 days	Python datetime
+Sat, Feb 2, 2008 - today	18 years 10 months 3 weeks 5 days	Python datetime
+how long between 02/02/08 and today?	18 years 10 months 3 weeks 5 days	Python datetime
+since 02/02/08	18 years 10 months 3 weeks 5 days	Python datetime
+time since 02/02/2008	18 years 10 months 3 weeks 5 days	Python datetime
+how long since feb 2 2008	18 years 10 months 3 weeks 5 days	Python datetime
+how long ago was 02/02/08	18 years 10 months 3 weeks 5 days	Python datetime
+how long has it been since 02/02/08	18 years 10 months 3 weeks 5 days	Python datetime
+02/02/2008 - 03/03/2026	18 years 1 month 1 day	Python datetime
+today - today	same day	Python datetime
+jan 31 2027 - march 1 2027	1 month 1 day	Python datetime
+feb 29 2024 - feb 28 2025	1 year	Python datetime
+dec 31 2026 - jan 1 2027	1 day	Python datetime
+march 3 - june 5	3 months 2 days	Python datetime
+june 5 - march 3	3 months 2 days	Python datetime
+dec 20 to jan 5	2 weeks 2 days	Python datetime
+christmas - today	11 months 3 weeks 6 days	Python datetime
+today - christmas	3 days	Python datetime
+02/02 - today	1 month 5 days	Python datetime
+today - 02/02	10 months 3 weeks 5 days	Python datetime
+friday - today	4 days	Python datetime
+from monday to friday	4 days	Python datetime
+today to next friday	4 days	Python datetime
+march 14 2027 - march 15 2027	1 day	Python datetime
+1/1/1900 - 12/31/9999	8,099 years 11 months 4 weeks 2 days	Python datetime
+# difference in a unit
+02/02/08 - today in days	6,904 days	Python datetime
+02/02/08 - today in weeks	986 weeks 2 days	Python datetime
+02/02/08 - today in months	226 months 3 weeks 5 days	Python datetime
+02/02/08 - today in years	18 years 10 months 3 weeks 5 days	Python datetime
+days between 02/02/08 and today	6,904 days	Python datetime
+how many days between 3/4 and 5/6	63 days	Python datetime
+months between march and june	3 months	Python datetime
+years since 02/02/08	18 years 10 months 3 weeks 5 days	Python datetime
+months until 02/02	1 month 5 days	Python datetime
+days from today until 02/02	36 days	Python datetime
+time until christmas in weeks	51 weeks 5 days	Python datetime
+hours between march 13 2027 and march 14 2027	24 hours	Python datetime
+hours between march 14 2027 and march 15 2027	23 hours	Python datetime
+hours between nov 7 2027 and nov 8 2027	25 hours	Python datetime
+yesterday - today in hours	24 hours	Python datetime
+minutes from today to tomorrow	1,440 minutes	Python datetime
+days since today	0 days	Python datetime
+# days until
+days until 02/02	36 days	Python datetime
+days until 2/2	36 days	Python datetime
+days until 02/02/2027	36 days	Python datetime
+days until feb 2	36 days	Python datetime
+days until 2 feb	36 days	Python datetime
+days until february 2nd	36 days	Python datetime
+days until Tue, Feb 2, 2027	36 days	Python datetime
+days until march 3	65 days	Python datetime
+days until 3 march	65 days	Python datetime
+days until 3rd of march 2027	65 days	Python datetime
+days until march 3rd, 2027	65 days	Python datetime
+days until 2027/03/03	65 days	Python datetime
+days until march	63 days	Python datetime
+days until march 2028	429 days	Python datetime
+days until 25/12/2027	362 days	Python datetime
+days until christmas	362 days	Python datetime
+days until christmas 2027	362 days	Python datetime
+days until feb 29	428 days	Python datetime
+days until 2/29	428 days	Python datetime
+days until tomorrow	1 day	Python datetime
+days until the day after tomorrow	2 days	Python datetime
+days until monday	0 days	Python datetime
+days until this monday	0 days	Python datetime
+days until next monday	7 days	Python datetime
+days until friday	4 days	Python datetime
+days until fri	4 days	Python datetime
+days until next friday	4 days	Python datetime
+days until sunday	6 days	Python datetime
+days until next month	4 days	Python datetime
+days until next year	4 days	Python datetime
+days until end of month	3 days	Python datetime
+days until the end of the year	3 days	Python datetime
+days until end of next month	34 days	Python datetime
+days until start of next year	4 days	Python datetime
+days until end of february	62 days	Python datetime
+days until end of february 2028	428 days	Python datetime
+days until thanksgiving	332 days	Python datetime
+days until black friday	333 days	Python datetime
+days until labor day	252 days	Python datetime
+days until memorial day	154 days	Python datetime
+days until mother's day	132 days	Python datetime
+days until mother’s day	132 days	Python datetime
+days until fathers day	174 days	Python datetime
+days until mlk day	21 days	Python datetime
+days until martin luther king day	21 days	Python datetime
+days until independence day	188 days	Python datetime
+days until 4th of july	188 days	Python datetime
+days until the 4th of july	188 days	Python datetime
+days until new year's day	4 days	Python datetime
+days until new year's eve	3 days	Python datetime
+days until boxing day	363 days	Python datetime
+days until st patrick's day	79 days	Python datetime
+days until st. patrick’s day	79 days	Python datetime
+days until juneteenth	173 days	Python datetime
+days until veterans day	318 days	Python datetime
+days until valentine's day	48 days	Python datetime
+days until halloween	307 days	Python datetime
+days until easter	90 days	Python datetime
+days until easter 2028	475 days	Python datetime
+days until easter 2038	4,136 days	Python datetime
+how many days till 02/02	36 days	Python datetime
+days left until 02/02	36 days	Python datetime
+days to christmas	362 days	Python datetime
+# days since
+days since friday	3 days	Python datetime
+days since monday	0 days	Python datetime
+days since last monday	7 days	Python datetime
+days since last friday	3 days	Python datetime
+days since christmas	3 days	Python datetime
+days since march	302 days	Python datetime
+days since easter	267 days	Python datetime
+days since easter 2000	9,745 days	Python datetime
+days since easter 1961	24,011 days	Python datetime
+days since yesterday	1 day	Python datetime
+days since the day before yesterday	2 days	Python datetime
+days since feb 29	1,033 days	Python datetime
+days since 02/02	329 days	Python datetime
+days since 02/02/68	21,514 days	Python datetime
+days since start of the year	361 days	Python datetime
+days since thanksgiving	32 days	Python datetime
+days since december	27 days	Python datetime
+how many days ago was christmas	3 days	Python datetime
+how many days has it been since easter	267 days	Python datetime
+# until
+until 02/02	1 month 5 days	Python datetime
+time until christmas	11 months 3 weeks 6 days	Python datetime
+how long until march 3 2027	2 months 3 days	Python datetime
+how long till easter	3 months	Python datetime
+countdown to 02/02/2027	1 month 5 days	Python datetime
+time until friday	4 days	Python datetime
+until today	same day	Python datetime
+time until 5pm	5 hours	Python datetime
+hours until 5pm	5 hours	Python datetime
+minutes until 17:30	330 minutes	Python datetime
+minutes until 5.30pm	330 minutes	Python datetime
+until 9:15am	21 hours 15 minutes	Python datetime
+how long until noon	24 hours	Python datetime
+time since 9am	3 hours	Python datetime
+hours since 11pm	13 hours	Python datetime
+hours until tomorrow	12 hours	Python datetime
+hours until christmas	8,676 hours	Python datetime
+hours until june 1	3,707 hours	Python datetime
+minutes since yesterday	2,160 minutes	Python datetime
+# shifts
+today + 2 weeks - 3 days	Fri, Jan 8, 2027	Python datetime
+02/02/08 + 100 days	Mon, May 12, 2008	Python datetime
+02/02 + 2 weeks	Tue, Feb 16, 2027	Python datetime
+3/4 + 2 days	Sat, Mar 6, 2027	Python datetime
+jan 31 + 1 month	Sun, Feb 28, 2027	Python datetime
+jan 31 2028 + 1 month	Tue, Feb 29, 2028	Python datetime
+march 31 2027 - 1 month	Sun, Feb 28, 2027	Python datetime
+feb 29 2024 + 1 year	Fri, Feb 28, 2025	Python datetime
+feb 29 2024 + 4 years	Tue, Feb 29, 2028	Python datetime
+today plus 1 year 2 months 3 days	Thu, Mar 2, 2028	Python datetime
+today + 1 year, 2 months and 3 days	Thu, Mar 2, 2028	Python datetime
+today minus 18 years 10 months 3 weeks 5 days	Sat, Feb 2, 2008	Python datetime
+02/02/08 + 18 years 10 months 3 weeks 5 days	Mon, Dec 28, 2026	Python datetime
+today+3d	Thu, Dec 31, 2026	Python datetime
+now + 2 days	Wed, Dec 30, 2026	Python datetime
+a week from today	Mon, Jan 4, 2027	Python datetime
+two weeks from tomorrow	Tue, Jan 12, 2027	Python datetime
+a fortnight after christmas	Sat, Jan 8, 2028	Python datetime
+1 quarter from now	Sun, Mar 28, 2027	Python datetime
+a decade ago	Wed, Dec 28, 2016	Python datetime
+in a month	Thu, Jan 28, 2027	Python datetime
+in 3 weeks	Mon, Jan 18, 2027	Python datetime
+in twelve days	Sat, Jan 9, 2027	Python datetime
+1 year 2 months ago	Tue, Oct 28, 2025	Python datetime
+6,904 days ago	Sat, Feb 2, 2008	Python datetime
+3 days before easter 2027	Thu, Mar 25, 2027	Python datetime
+6 mos from now	Mon, Jun 28, 2027	Python datetime
+1 day after dec 31 2026	Fri, Jan 1, 2027	Python datetime
+what day is 45 days from now	Thu, Feb 11, 2027	Python datetime
+what day was it 30 days ago	Sat, Nov 28, 2026	Python datetime
+next friday + 1 week	Fri, Jan 8, 2027	Python datetime
+3 weeks after thanksgiving	Thu, Dec 16, 2027	Python datetime
+1 month before march 31 2027 	Sun, Feb 28, 2027	Python datetime
+now + 3 hours	3:00 PM	Python datetime
+in 3 hours	3:00 PM	Python datetime
+an hour ago	11:00 AM	Python datetime
+in half an hour	12:30 PM	Python datetime
+in 1.5 hours	1:30 PM	Python datetime
+now + 1 day 3 hours	3:00 PM	Python datetime
+2 hours before 5pm	3:00 PM	Python datetime
+# working days
+business days until 02/02	26 business days	Python datetime
+workdays until friday	4 business days	Python datetime
+how many working days until christmas	259 business days	Python datetime
+weekdays between 02/02/08 and today	4,931 business days	Python datetime
+business days since dec 25 2026	1 business day	Python datetime
+business days from jan 2 2027 to jan 3 2027	0 business days	Python datetime
+workdays between jan 3 2027 and jan 4 2027	1 business day	Python datetime
+today + 10 business days	Mon, Jan 11, 2027	Python datetime
+10 business days from now	Mon, Jan 11, 2027	Python datetime
+10 business days from today	Mon, Jan 11, 2027	Python datetime
+jan 2 2027 + 5 business days	Fri, Jan 8, 2027	Python datetime
+jan 3 2027 - 1 business day	Fri, Jan 1, 2027	Python datetime
+jan 2 2027 - 7 workdays	Thu, Dec 24, 2026	Python datetime
+3 working days before march 3 2027	Fri, Feb 26, 2027	Python datetime
+in 253 business days	Thu, Dec 16, 2027	Python datetime
+# ages
+age 02/02/2008	18 years 10 months 3 weeks 5 days	Python datetime
+born 02/02/08	18 years 10 months 3 weeks 5 days	Python datetime
+how old is someone born on 02/02/08	18 years 10 months 3 weeks 5 days	Python datetime
+how old is someone born in feb 2 2008	18 years 10 months 3 weeks 5 days	Python datetime
+age of someone born february 2 2008	18 years 10 months 3 weeks 5 days	Python datetime
+born 02/02/40	86 years 10 months 3 weeks 5 days	Python datetime
+born feb 29 2004	22 years 9 months 4 weeks 1 day	Python datetime
+born dec 28 2000	26 years	Python datetime
+# one day
+02/02/2008	Sat, Feb 2, 2008	Python datetime
+02/02/08	Sat, Feb 2, 2008	Python datetime
+2027-03-03	Wed, Mar 3, 2027	Python datetime
+2026-12-27	Sun, Dec 27, 2026	Python datetime
+2027/3/3	Wed, Mar 3, 2027	Python datetime
+02.02.2008	Sat, Feb 2, 2008	Python datetime
+25/12/2026	Fri, Dec 25, 2026	Python datetime
+march 3 2027	Wed, Mar 3, 2027	Python datetime
+march 3	Wed, Mar 3, 2027	Python datetime
+next friday	Fri, Jan 1, 2027	Python datetime
+last friday	Fri, Dec 25, 2026	Python datetime
+end of month	Thu, Dec 31, 2026	Python datetime
+when is easter	Sun, Mar 28, 2027	Python datetime
+when was easter	Sun, Apr 5, 2026	Python datetime
+when is thanksgiving 2027	Thu, Nov 25, 2027	Python datetime
+black friday	Fri, Nov 26, 2027	Python datetime
+what day was 02/02/08	Sat, Feb 2, 2008	Python datetime
+what day will christmas 2027 be	Sat, Dec 25, 2027	Python datetime
+what weekday is 3/4	Thu, Mar 4, 2027	Python datetime
+day of the week 02/02/08	Sat, Feb 2, 2008	Python datetime
+what date is next friday	Fri, Jan 1, 2027	Python datetime
+what's the date	Mon, Dec 28, 2026	Python datetime
+what is today's date?	Mon, Dec 28, 2026	Python datetime
+what day is it	Mon, Dec 28, 2026	Python datetime
+what day is today	Mon, Dec 28, 2026	Python datetime
+the day after tomorrow	Wed, Dec 30, 2026	Python datetime
+# the calendar
+days in february 2028	29 days	Python datetime
+days in february	28 days	Python datetime
+how many days in february 2027	28 days	Python datetime
+days in december	31 days	Python datetime
+days in 2028	366 days	Python datetime
+how many days are in 2027	365 days	Python datetime
+days in this month	31 days	Python datetime
+business days in february 2027	20 business days	Python datetime
+days left in the year	3 days	Python datetime
+days left in this month	3 days	Python datetime
+days left in 2026	3 days	Python datetime
+is 2028 a leap year	Yes	Python datetime
+is 2100 a leap year	No	Python datetime
+is 2000 a leap year?	Yes	Python datetime
+week number	Week 53	Python datetime
+what week is it	Week 53	Python datetime
+week of jan 1 2027	Week 53	Python datetime
+week number of 02/02	Week 5	Python datetime
+week of jan 4 2027	Week 1	Python datetime
+what week is dec 31 2029	Week 1	Python datetime
+day of the year	Day 362	Python datetime
+what day of the year is it	Day 362	Python datetime
+day of the year march 1 2028	Day 61	Python datetime
+day of the year 12/31/2028	Day 366	Python datetime
+# clock spans
+9am - 5pm	8 hours	Python datetime
+9am-5pm	8 hours	Python datetime
+5pm - 3pm	2 hours	Python datetime
+5.30pm - 3pm	2.5 hours	Python datetime
+17:30 - 3pm	2.5 hours	Python datetime
+minutes between 9am and 5pm	480 minutes	Python datetime
+how long from 9am to 5:30pm	8.5 hours	Python datetime
+10pm to 6am	8 hours	Python datetime
+# more ways to ask
+days left this month	3 days	Python datetime
+days left this year	3 days	Python datetime
+days left in the month	3 days	Python datetime
+business days left this month	3 business days	Python datetime
+how many days are left this year	3 days	Python datetime
+hours between now and 5pm	5 hours	Python datetime
+hours from now to 11am	23 hours	Python datetime
+minutes between now and 5pm	300 minutes	Python datetime
+9:00 - 17:00	8 hours	Python datetime
+9:00-17:30	8.5 hours	Python datetime
+10:00 to 17:00	7 hours	Python datetime
+age of 02/02/08	18 years 10 months 3 weeks 5 days	Python datetime
+how old am i if born 02/02/08	18 years 10 months 3 weeks 5 days	Python datetime
+how old is someone if born on 02/02/08	18 years 10 months 3 weeks 5 days	Python datetime
+day of the week of 02/02/08	Sat, Feb 2, 2008	Python datetime
+weekday of 02/02/08	Sat, Feb 2, 2008	Python datetime
+what day of the week was 02/02/08	Sat, Feb 2, 2008	Python datetime
+what day of week was 02/02/08	Sat, Feb 2, 2008	Python datetime
+day of the year of 02/02/08	Day 33	Python datetime
+days until sunday jan 3	6 days	Python datetime
+days until sunday, jan 3	6 days	Python datetime
+days until sun 3 jan 2027	6 days	Python datetime
+sunday jan 3	Sun, Jan 3, 2027	Python datetime
+days since friday dec 25	3 days	Python datetime
+march the 3rd	Wed, Mar 3, 2027	Python datetime
+fourth of july	Sun, Jul 4, 2027	Python datetime
+the fourth of july	Sun, Jul 4, 2027	Python datetime
+july fourth 2028	Tue, Jul 4, 2028	Python datetime
+days until march the 3rd 2028	431 days	Python datetime
+the twenty-first of june	Mon, Jun 21, 2027	Python datetime
+what is the date in 3 weeks	Mon, Jan 18, 2027	Python datetime
+what day will it be in 3 weeks	Mon, Jan 18, 2027	Python datetime
+what will the date be in 3 weeks	Mon, Jan 18, 2027	Python datetime
+what is the date 3 weeks from now	Mon, Jan 18, 2027	Python datetime
+the day after christmas	Sun, Dec 26, 2027	Python datetime
+days until the day after christmas	363 days	Python datetime
+the day before easter	Sat, Mar 27, 2027	Python datetime
+day after next friday	Sat, Jan 2, 2027	Python datetime
+days until the day before new year	3 days	Python datetime
+days until the day after friday	5 days	Python datetime
+next christmas	Sat, Dec 25, 2027	Python datetime
+last christmas	Fri, Dec 25, 2026	Python datetime
+days until next christmas	362 days	Python datetime
+days since last christmas	3 days	Python datetime
+last easter	Sun, Apr 5, 2026	Python datetime
+easter this year	Sun, Apr 5, 2026	Python datetime
+easter next year	Sun, Mar 28, 2027	Python datetime
+days until easter next year	90 days	Python datetime
+christmas last year	Thu, Dec 25, 2025	Python datetime
+how many more days until 02/02	36 days	Python datetime
+how long before 02/02	1 month 5 days	Python datetime
+how many days before 02/02	36 days	Python datetime
+difference in days between 02/02/08 and 02/02/09	366 days	Python datetime
+difference in days between 02/02/08 and today	6,904 days	Python datetime
+was 2024 a leap year	Yes	Python datetime
+is this year a leap year	No	Python datetime
+was last year a leap year	No	Python datetime
+is next year a leap year	No	Python datetime
+today + 2w3d	Thu, Jan 14, 2027	Python datetime
+today + 2w 3d	Thu, Jan 14, 2027	Python datetime
+today + 1y2mo3d	Thu, Mar 2, 2028	Python datetime
+in 2w3d	Thu, Jan 14, 2027	Python datetime
+now + 1h30min	1:30 PM	Python datetime
+days until 2027	4 days	Python datetime
+until 2028	1 year 4 days	Python datetime
+days since 2020	2,553 days	Python datetime
+days between 2020 and 2026	2,192 days	Python datetime
+# hours to the end of a day
+hours until end of year	84 hours	Python datetime
+hours until end of month	84 hours	Python datetime
+minutes until end of month	5,040 minutes	Python datetime
+hours until the end of next month	828 hours	Python datetime
+hours until end of march	2,243 hours	Python datetime
+hours since end of november	660 hours	Python datetime
+hours until start of next year	84 hours	Python datetime
+hours from start of year to end of year	8,760 hours	Python datetime
+time until end of year in hours	84 hours	Python datetime
+days until end of year	3 days	Python datetime
+hours between now and tomorrow	12 hours	Python datetime
+hours until tomorrow	12 hours	Python datetime
+minutes between now and tomorrow	720 minutes	Python datetime
+hours between yesterday and now	36 hours	Python datetime
+hours between today and tomorrow	24 hours	Python datetime
+hours since today	12 hours	Python datetime
+tomorrow - now in hours	12 hours	Python datetime
+hours from now to end of month	84 hours	Python datetime
+# times on both sides of noon
+6pm - 7am	nil	by hand
+5 pm - 9 am	nil	by hand
+noon - 1am	nil	by hand
+noon - midnight	12 hours	by hand
+5pm - 5am	12 hours	by hand
+11am - 9am	2 hours	by hand
+17:00 - 9:00	nil	by hand
+9:00 - 5:00	nil	by hand
+9:00 - 5pm	nil	by hand
+9:00	nil	by hand
+9:00 - 12:00	nil	by hand
+# days that look like numbers
+02/02/2008-03/03/2026	18 years 1 month 1 day	Python datetime
+02/02/2008 – 03/03/2026	18 years 1 month 1 day	Python datetime
+02/02/2008 − 03/03/2026	18 years 1 month 1 day	Python datetime
+02/02/2008–03/03/2026	18 years 1 month 1 day	Python datetime
+02.02.2008-03.03.2026	18 years 1 month 1 day	Python datetime
+2008-02-02 - 2026-12-28	18 years 10 months 3 weeks 5 days	Python datetime
+2184/10/12 - 05/31/2021	163 years 4 months 1 week 5 days	Python datetime
+2000-10-5	Thu, Oct 5, 2000	Python datetime
+2026-12-28 - 2027-03-03	2 months 3 days	Python datetime
+2026-12-28 + 30	nil	by hand
+2026-12-28+30	nil	by hand
+2027-03-03 - 5	nil	by hand
+12-28-2026 + 30	nil	by hand
+2000-10-5 + 1	nil	by hand
+(2026-12-28) * 2	nil	by hand
+2026−12−28 + 30	nil	by hand
+2008-02-02 - 2026-12	nil	by hand
+2002-08-14 - 2275/8/1	nil	by hand
+5 + 2026-12-28	nil	by hand
+2026-13-01 + 5	nil	by hand
+00-13-2026 + 5	nil	by hand
+2000-10-5/5	1,989	by hand
+5 + 30/15/2000	5.001	by hand
+28/14/2000	0.001	by hand
+13/13/2026	nil	by hand
+3/4-1/2	1/4	by hand
+2000 - 10 - 5	1,985	by hand
+100-20-5	nil	by hand
+2000-10	1,990	by hand
+days until monday jan 3	nil	by hand
+monday jan 3	nil	by hand
+days since monday dec 25	nil	by hand
+last month	nil	by hand
+next year	nil	by hand
+this year	nil	by hand
+2027	nil	by hand
+hours until 2030	nil	by hand
+minutes until 1730	nil	by hand
+born 2008	nil	by hand
+today - 2020	nil	by hand
+next march 3	nil	by hand
+the day after	nil	by hand
+the day after march	nil	by hand
+difference between 2026 and 2020	nil	by hand
+difference in months between 3/4	nil	by hand
+how long before	nil	by hand
+today + 2w3w	nil	by hand
+today + 3d2w	nil	by hand
+is a leap year	nil	by hand
+days left	nil	by hand
+6.904 days ago	nil	by hand
+# no answer, or still arithmetic
+02/	nil	by hand
+1/2/3	0.1666666667	by hand
+12/3/2400	Sun, Dec 3, 2400	by hand
+13/45/2400	0.0001203704	by hand
+100/10/2	5	by hand
+7/2/2	1.75	by hand
+12/3/4	1	by hand
+2400/12/10	20	by hand
+3/4 - 1/2	1/4	by hand
+1/2 + 1/4	3/4	by hand
+12/25 - 1/2	-1/50	by hand
+days until	nil	by hand
+days until 02/	nil	by hand
+days until 02/0	nil	by hand
+02/02/08 -	nil	by hand
+02/02/08 - t	nil	by hand
+02/02/08 - to	nil	by hand
+02/02/08 - tod	nil	by hand
+02/02/08 - 2	nil	by hand
+02/02/08 - 02/02	nil	by hand
+02/02/08 - 03/04/2	nil	by hand
+02/02/08 +	nil	by hand
+02/02/08 + 3	nil	by hand
+02/02/08 + 3 d ago	nil	by hand
+02/30/2026	nil	by hand
+13/13/2026	nil	by hand
+days until 02/30	nil	by hand
+days until 13/13/2026	nil	by hand
+days until 02/29/2027	nil	by hand
+feb 30 - today	nil	by hand
+02.13.2008 - today	nil	by hand
+2027-13-01 - today	nil	by hand
+days until 02/02/202	nil	by hand
+days until 02/02/08	nil	by hand
+since 02/02/2030	nil	by hand
+days since tomorrow	nil	by hand
+friday	nil	by hand
+may	nil	by hand
+easter	nil	by hand
+today	nil	by hand
+now	nil	by hand
+date	nil	by hand
+age	nil	by hand
+march	nil	by hand
+march 2027	nil	by hand
+next month	nil	by hand
+this week	nil	by hand
+last month	nil	by hand
+days until last month	nil	by hand
+june - today	nil	by hand
+friday - monday	nil	by hand
+dec 20 - jan 5	nil	by hand
+jan 5 - dec 20	11 months 2 weeks 1 day	by hand
+difference between 3/4 and 1/2	nil	by hand
+3/4 to 1/2	nil	by hand
+10pm - 6am	nil	by hand
+5pm - 5pm	nil	by hand
+tomorrow + 3 hours	nil	by hand
+today + 1.5 days	nil	by hand
+today + 2 days 1 week	nil	by hand
+today + 1 day 2 days	nil	by hand
+today + and 3 days	nil	by hand
+today + 3	nil	by hand
+today + 99999999999 days	nil	by hand
+today + 99999999999999999999999999999999999999999 years	nil	by hand
+99999999999999999999 weeks ago	nil	by hand
+500000 years from now	nil	by hand
+days until 99/99/9999	nil	by hand
+born 02/02/2030	nil	by hand
+born 02/02	nil	by hand
+born 2008	nil	by hand
+age of empires	nil	by hand
+days in year	nil	by hand
+days until friday the 13th	nil	by hand
+wed, march 3 2026 - today	nil	by hand
+is 28 a leap year	nil	by hand
+1.2.3	nil	by hand
+10.10.26	nil	by hand
+12-10-5	nil	by hand
+555-12-3456	nil	by hand
+10 - 5 days	nil	by hand
+5 days - 3	nil	by hand
+9am until christmas	nil	by hand
+days until 5pm	nil	by hand
+march 3 march 4	nil	by hand
+february 29 2027	nil	by hand
+minutes until 5	nil	by hand
+# to midnight, and dates beside a symbol
+9am - midnight	15 hours	by hand
+9am - 12am	15 hours	by hand
+11pm - midnight	1 hour	by hand
+noon - midnight	12 hours	by hand
+2026-12-28/2	nil	by hand
+2026-12-28*2	nil	by hand
+-2026-12-28	nil	by hand
+2026-12-28/2027-01-05	nil	by hand

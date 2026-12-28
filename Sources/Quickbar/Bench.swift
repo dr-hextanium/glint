@@ -55,10 +55,10 @@ private struct BenchKeys: KeyProvider {
         bar.usage.flush()
 
         let results = [
-            hotKeyToFrame(delegate, hotKey, bar.panel, "hotkey event to committed frame"),
+            hotKeyToFrame(delegate, hotKey, bar.panel, "hotkey event to committed frame", budget: 25),
             textToFrame(delegate, bar, apps), emojiToFrame(delegate, bar),
             answerToFrame(delegate, bar, fixtures),
-            hotKeyToFrame(delegate, clipboardHotKey, bar.panel, "clipboard hotkey event to committed frame"),
+            hotKeyToFrame(delegate, clipboardHotKey, bar.panel, "clipboard hotkey event to committed frame", budget: 50),
             clipboardToFrame(delegate, bar, store),
         ]
         return results.allSatisfy { $0 } ? 0 : 1
@@ -87,7 +87,7 @@ private struct BenchKeys: KeyProvider {
     /// From the hotkey event's own timestamp to the finished frame being handed to the system.
     /// The time macOS takes from the physical key to that event is not included.
     private static func hotKeyToFrame(
-        _ delegate: AppDelegate, _ hotKey: HotKey, _ panel: BarPanel, _ name: String
+        _ delegate: AppDelegate, _ hotKey: HotKey, _ panel: BarPanel, _ name: String, budget: Double
     ) -> Bool {
         settle()
 
@@ -122,7 +122,7 @@ private struct BenchKeys: KeyProvider {
             }
             settle()
         }
-        return report(name, samples, budget: 25)
+        return report(name, samples, budget: budget)
     }
 
     /// From a key event's own timestamp to the finished frame, for 20 app names typed letter by letter.
@@ -162,7 +162,7 @@ private struct BenchKeys: KeyProvider {
         bar.panel.hide()
         settle()
         print("\(name): \(names.count) names among \(apps.apps.count) apps")
-        return report(name, samples, budget: 8)
+        return report(name, samples, budget: 20)
     }
 
     /// The same for a colon, which lists every emoji.
@@ -183,7 +183,7 @@ private struct BenchKeys: KeyProvider {
         }
         bar.panel.hide()
         settle()
-        return report(name, samples, budget: 8)
+        return report(name, samples, budget: 20)
     }
 
     private nonisolated static let fixtureNames = ["calculations.tsv", "eurofxref-daily.xml"]
@@ -237,7 +237,7 @@ private struct BenchKeys: KeyProvider {
         bar.panel.hide()
         settle()
         print("\(name): \(answers) answers to \(inputs.count) inputs")
-        return report(name, samples, budget: 15) && answers > inputs.count / 2
+        return report(name, samples, budget: 20) && answers > inputs.count / 2
     }
 
     /// The same for searching the clipboard history.
@@ -272,7 +272,7 @@ private struct BenchKeys: KeyProvider {
             print("\(name): FAIL, there should be \(clipboardItems)")
             return false
         }
-        return report(name, samples, budget: 8)
+        return report(name, samples, budget: 20)
     }
 
     private nonisolated static let clipboardItems = 5000

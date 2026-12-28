@@ -118,6 +118,7 @@ private final class Clock: @unchecked Sendable {
 
     @Test(arguments: [
         ("calculator.png", "5 km 300 m +", "5.3 km"), ("convert.png", "5pm london in tokyo", nil as String?),
+        ("dates.png", "02/02/08 - today", nil),
     ])
     func answers(file: String, query: String, expected: String?) async throws {
         let folder = FileManager.default.temporaryDirectory.appending(path: "quickbar-tests-\(UUID().uuidString)")

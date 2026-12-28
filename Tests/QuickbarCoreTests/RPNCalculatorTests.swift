@@ -440,12 +440,15 @@ struct ClockUnitTests {
     func timesAreNotCalculatedAsLengths(usesRPN: Bool) async throws {
         let directory = try TemporaryDirectory()
         let calculator = try await makeCalculator(usesRPN: usesRPN, in: directory)
-        for input in ["5pm - 3pm", "5 pm + 3 pm", "5 pm * 2", "2 * 5 pm", "5 pm 3 pm -", "5pm 3pm -", "rpn 5 pm 3 pm -",
+        for input in ["5 pm + 3 pm", "5 pm * 2", "2 * 5 pm", "5 pm 3 pm -", "5pm 3pm -", "rpn 5 pm 3 pm -",
                       "rpn 5 pm 2 *", "5 pm 2 *", "5pm 2 *", "12 pm / 2", "1pm+1pm", "05 pm + 1 pm", "5 pm + 3 nm",
                       "(5 pm) * 2", "5 pm + 3 pm in nm", "5\u{A0}pm + 3\u{202F}pm", "5 pm sqrt", "5 pm^2 in nm^2",
-                      "9 am + 3 am", "9 am - 5 pm", "5 PM - 3 PM", "100 pm + 5 pm", "5 pm dup +", "5 pm / 1 s",
-                      "5.30pm - 3.30pm", "5.30pm 2 *", "5.30 pm + 1 pm", "rpn 5.30pm 2 *"] {
+                      "9 am + 3 am", "100 pm + 5 pm", "5 pm dup +", "5 pm / 1 s",
+                      "5.30pm 2 *", "5.30 pm + 1 pm", "rpn 5.30pm 2 *"] {
             #expect(calculator.answer(input) == nil, "\(input) \(usesRPN)")
+        }
+        for (input, hours) in [("5pm - 3pm", 2), ("5 PM - 3 PM", 2), ("9 am - 5 pm", 8), ("5.30pm - 3.30pm", 2)] {
+            #expect(calculator.answer(input)?.display == "\(hours) hours", "\(input) \(usesRPN)")
         }
         #expect(calculator.answer("5 pm in nm")?.plain == "0.005 nm")
         #expect(calculator.answer("5.30 pm in nm")?.plain == "0.0053 nm")

@@ -161,8 +161,9 @@ private func numberEnd(_ text: [Character], from start: Int, _ isDigit: (Int) ->
 }
 
 /// `12/25/2026`, `3/4/27` or `2026/12/25` anywhere in it. `100/10/2` and `7/2/2` are calculations.
-private func hasDate(_ input: String) -> Bool {
-    input.split { !$0.isNumber && $0 != "/" && $0 != "." }.contains { piece in
+/// With dashes only a year with four digits makes a date, `2026-12-25`, and only without spaces: `2000 - 10 - 5` is none.
+func hasDate(_ input: String) -> Bool {
+    hasDashedDate(input) || input.split { !$0.isNumber && $0 != "/" && $0 != "." }.contains { piece in
         let parts = piece.split(separator: "/", omittingEmptySubsequences: false).map { Int($0) ?? -1 }
         guard parts.count == 3, !parts.contains(-1) else { return false }
         let years = 1900...2100, months = 1...12, days = 1...31
@@ -172,6 +173,25 @@ private func hasDate(_ input: String) -> Bool {
         return isDayAndMonth && (isShortYear || years.contains(parts[2]))
             || years.contains(parts[0]) && months.contains(parts[1]) && days.contains(parts[2])
     }
+}
+
+private func hasDashedDate(_ input: String) -> Bool {
+    // Written out in full it is a date beside any symbol too, `2026-12-28/2`. `2000-10-5/5` is none.
+    let isFull = { (piece: Substring) in piece.count == 10 && piece.split { !$0.isNumber }.map(\.count) == [4, 2, 2] }
+    return input.split { $0.isWhitespace || "+()*/×÷^".contains($0) }
+        .contains { isFull($0.drop { "-\u{2212}".contains($0) }) && isDashedDate($0.drop { "-\u{2212}".contains($0) }) }
+        || input.split { $0.isWhitespace || "+()".contains($0) }.contains(where: isDashedDate)
+}
+
+private func isDashedDate(_ piece: Substring) -> Bool {
+    let parts = piece.split(omittingEmptySubsequences: false) { "-\u{2212}".contains($0) }
+    guard parts.count == 3, parts.allSatisfy({ $0.utf8.allSatisfy { (48...57).contains($0) } }) else { return false }
+    let hasYearFirst = parts[0].count == 4
+    guard let year = Int(hasYearFirst ? parts[0] : parts[2]), (1900...9999).contains(year),
+          let a = Int(hasYearFirst ? parts[2] : parts[0]), let b = Int(parts[1]) else { return false }
+    // `2026-13-01` is a mistake, not a calculation.
+    if parts.contains(where: { $0.count == 2 && $0.first == "0" }) { return true }
+    return min(a, b) > 0 && max(a, b) <= 31 && (hasYearFirst ? b : min(a, b)) <= 12
 }
 
 /// `555-1234`, `2026-12-26`, `1-800-555`. Not `12/25`, `9-5` or `2026-12`.

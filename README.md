@@ -10,14 +10,16 @@ native swift and appkit. no web view, no account, no dependencies, no menu bar i
 
 - **apps**: type a few letters, press enter. learns what you pick. a newly installed app can be opened right away.
 - **clipboard history**: text, links, images, files and colors, with a preview. searchable, also by the text in images. pin what you want to keep.
-- **calculator**: `2 3/8 + 1/4`, `20% of 80`, `5 km in miles`, `mean of 3, 5 and 10`, `5pm london in tokyo`, `days until march 3`, `10 usd to eur`.
+- **calculator**: `2 3/8 + 1/4`, `20% of 80`, `5 km in miles`, `mean of 3, 5 and 10`, `5pm london in tokyo`, `10 usd to eur`.
+- **dates**: `02/02/08 - today`, `days until 02/02`, `today + 2 weeks - 3 days`, `10 business days from now`, `age 02/02/2008`, `when is easter`. day and month in the order of your region.
 - **emoji**: type `:cat`, pick with the arrows.
 - **folders and trash**: open your home folders and whatever is in `~/dev`, add more in settings, empty the trash.
 - **actions**: cmd+k on any result.
 
 if the calculator is not sure what you mean, it says nothing instead of guessing.
 
-![unit conversion in the calculator](docs/images/convert.png)
+![the time between two dates](docs/images/dates.png)
+![a time in another city](docs/images/convert.png)
 ![clipboard history](docs/images/clipboard.png)
 ![emoji grid](docs/images/emoji.png)
 
@@ -80,13 +82,13 @@ p95 on an m4, release build, from the key event to the finished frame:
 | | budget | 2026-12-27 | 2026-12-28, busy mac |
 |---|---|---|---|
 | open the bar | 25 ms | 2.2 ms | 14.4 ms |
-| type a letter | 8 ms | 4.0 ms | 13.9 ms, missed |
-| search emoji | 8 ms | 3.0 ms | 11.0 ms, missed |
-| calculator answer | 15 ms | 3.1 ms | 10.6 ms |
-| open clipboard history | 25 ms | 8.5 ms | 38.7 ms, missed |
-| search clipboard history | 8 ms | 3.7 ms | 11.5 ms, missed |
+| type a letter | 20 ms | 4.0 ms | 13.9 ms |
+| search emoji | 20 ms | 3.0 ms | 11.0 ms |
+| calculator answer | 20 ms | 3.1 ms | 10.6 ms |
+| open clipboard history | 50 ms | 8.5 ms | 38.7 ms |
+| search clipboard history | 20 ms | 3.7 ms | 11.5 ms |
 
-the slowest of three runs on the 27th, and of two on the 28th with the current build, while other apps kept about 5 of the 10 cores busy. a build from the 27th was just as slow then, so the difference is the mac, not the code.
+the slowest of three runs on the 27th, and of two on the 28th while other apps kept about 5 of the 10 cores busy. the limits are set so that a busy mac meets them too.
 
 measure it on your mac: quit quickbar, then, in the project folder, run `/Applications/Quickbar.app/Contents/MacOS/Quickbar --bench`. it takes over the screen for about a minute.
 

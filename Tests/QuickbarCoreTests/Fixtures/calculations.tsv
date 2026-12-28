@@ -243,7 +243,7 @@ mean of apples	nil	no answer
 2 3	nil	no answer
 5 in cm	nil	no answer
 555-1234	nil	no answer
-2026-12-26	nil	no answer
+2026-12-26	Sat, Dec 26, 2026	Python datetime
 192.168.1.1	nil	no answer
 sin(30)	nil	no answer
 5 minutes in tokyos	nil	no answer
@@ -290,7 +290,7 @@ choose	nil	no answer
 notes in boston	nil	no answer
 9:30 in tokyo	nil	no answer
 5 pounds in usd	nil	no answer
-days until 3/4/2027	nil	no answer
+days until 3/4/2027	414 days	Python datetime
 10 divided	nil	no answer
 % of 5	nil	no answer
 as fraction	nil	no answer
@@ -418,10 +418,10 @@ time in arizona	8:30 AM	Python zoneinfo
 time difference between boston and london	5 hours	Python zoneinfo
 time difference between london and mumbai	5.5 hours	Python zoneinfo
 time difference between boston and nyc	0 hours	Python zoneinfo
-12/25/2026	nil	no answer
-12/25/26	nil	no answer
+12/25/2026	Fri, Dec 25, 2026	Python datetime
+12/25/26	Fri, Dec 25, 2026	Python datetime
 1/2/3	0.1666666667	Python
-2026/12/26	nil	no answer
+2026/12/26	Sat, Dec 26, 2026	Python datetime
 3/4/2027 + 5	nil	no answer
 12 / 3/4.5	nil	no answer
 10/2.5(2)	nil	no answer
@@ -448,10 +448,10 @@ $80 - 25% off + $5	65 USD	Python
 2000/5	400	Python
 7/2/2	1.75	Python
 12/3/4	1	Python
-2026-12-27	nil	a date
-2026/1/5	nil	a date
-25/12/2026	nil	a date
-10/10/26	nil	a date
+2026-12-27	Sun, Dec 27, 2026	Python datetime
+2026/1/5	Mon, Jan 5, 2026	Python datetime
+25/12/2026	Fri, Dec 25, 2026	Python datetime
+10/10/26	Sat, Oct 10, 2026	Python datetime
 three quarters of 80	60	Python
 two thirds of 9	6	Python
 half a mile in km	0.804672 km	exact definition

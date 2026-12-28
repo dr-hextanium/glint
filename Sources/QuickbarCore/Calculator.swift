@@ -29,6 +29,10 @@ public final class Calculator: Sendable {
     public func answer(_ input: String) -> Answer? {
         guard input.utf8.count <= 400 else { return nil }
         let text = expression(input)
+        if let days = DateSpan.ungrouped(input, locale: locale) {
+            return DateParser(now: now(), timeZone: timeZone, locale: locale).answer(days)
+        }
+        guard !DateParser.isImpossibleDay(text) else { return nil }
         guard !calculatesWithClockTime(text) else { return ordinary(input) }
         return RPNCalculator.answer(
             text, usesRPN: usesRPN, rates: rates.snapshot, locale: locale
