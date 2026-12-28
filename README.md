@@ -77,16 +77,16 @@ each one is asked for when it is first needed.
 
 p95 on an m4, release build, from the key event to the finished frame:
 
-| | p95 | budget |
-|---|---|---|
-| open the bar | 2.2 ms | 25 ms |
-| type a letter | 4.0 ms | 8 ms |
-| search emoji | 3.0 ms | 8 ms |
-| calculator answer | 3.1 ms | 15 ms |
-| open clipboard history | 8.5 ms | 25 ms |
-| search clipboard history | 3.7 ms | 8 ms |
+| | budget | 2026-12-27 | 2026-12-28, busy mac |
+|---|---|---|---|
+| open the bar | 25 ms | 2.2 ms | 14.4 ms |
+| type a letter | 8 ms | 4.0 ms | 13.9 ms, missed |
+| search emoji | 8 ms | 3.0 ms | 11.0 ms, missed |
+| calculator answer | 15 ms | 3.1 ms | 10.6 ms |
+| open clipboard history | 25 ms | 8.5 ms | 38.7 ms, missed |
+| search clipboard history | 8 ms | 3.7 ms | 11.5 ms, missed |
 
-the slowest of three runs on 2026-12-27.
+the slowest of three runs on the 27th, and of two on the 28th with the current build, while other apps kept about 5 of the 10 cores busy. a build from the 27th was just as slow then, so the difference is the mac, not the code.
 
 measure it on your mac: quit quickbar, then, in the project folder, run `/Applications/Quickbar.app/Contents/MacOS/Quickbar --bench`. it takes over the screen for about a minute.
 
