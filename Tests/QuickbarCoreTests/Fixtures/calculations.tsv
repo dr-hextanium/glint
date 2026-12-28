@@ -1,0 +1,464 @@
+# arithmetic and percent
+2 + 3 * 4	14	Python fractions
+(2 + 3) * 4	20	Python fractions
+0.1 + 0.2	0.3	Python fractions
+10 / 4	2.5	Python fractions
+1 / 3	0.3333333333	Python fractions
+2^10	1,024	Python fractions
+-2^2	-4	Python fractions
+2^3^2	512	Python fractions
+2^-3	0.125	Python fractions
+1,234.5 * 2	2,469	Python fractions
+7 - 12	-5	Python fractions
+5 x 3	15	Python fractions
+1920x1080	2,073,600	Python fractions
+5 times 3	15	Python fractions
+100 divided by 8	12.5	Python fractions
+12 plus 30 minus 2	40	Python fractions
+17 % 5	2	Python fractions
+17 mod 5	2	Python fractions
+1.5e3 + 1	1,501	Python fractions
+2(3 + 4)	14	Python fractions
+123456789 * 987654321	121,932,631,112,635,269	Python fractions
+what is 6 * 7?	42	Python fractions
+6*7=	42	Python fractions
+3² + 4²	25	Python fractions
+5 squared	25	Python fractions
+15% of 80	12	Python fractions
+80 + 20%	96	Python fractions
+80 - 25%	60	Python fractions
+20% off 50	40	Python fractions
+8% on 50	54	Python fractions
+20% tip on 80	16	Python fractions
+100 * 5%	5	Python fractions
+200 / 50%	400	Python fractions
+12.5% of 64	8	Python fractions
+5% + 3%	8%	by hand
+0.375 as %	37.5%	by hand
+12 is what % of 60	20%	12/60
+50 as % of 200	25%	50/200
+percent change from 50 to 75	50%	25/50
+30 is 20% of what	150	30/0.2
+# units
+5 km in miles	3.1068559612 mi	1 mi = 1609.344 m
+26.2 miles in km	42.1648128 km	1 mi = 1609.344 m
+6 ft in cm	182.88 cm	1 ft = 0.3048 m
+5 ft 10 in in cm	177.8 cm	1 in = 0.0254 m
+6'2" in cm	187.96 cm	1 in = 0.0254 m
+5 in in cm	12.7 cm	1 in = 2.54 cm
+150 lbs in kg	68.0388555 kg	1 lb = 0.45359237 kg
+70 kg in lbs	154.3235835294 lb	1 lb = 0.45359237 kg
+12 oz in g	340.1942775 g	1 oz = 1/16 lb
+11 stone in kg	69.85322498 kg	1 st = 14 lb
+1 troy ounce in g	31.1034768 g	NIST SP 811
+2 cups in ml	473.176473 mL	1 US cup = 1/16 US gal
+1 gallon in liters	3.785411784 L	1 US gal = 231 in^3
+1 uk pint in ml	568.26125 mL	UK pint, NIST SP 811
+60 mph in km/h	96.56064 km/h	1 mi = 1609.344 m
+100 km/h in mph	62.1371192237 mph	1 mi = 1609.344 m
+10 knots in km/h	18.52 km/h	1 kn = 1852 m/h
+30 psi in kPa	206.8427187951 kPa	lbf/in^2
+1 atm in psi	14.6959487755 psi	1 atm = 101325 Pa
+5 gb in mb	5,000 MB	SI prefixes
+1 GiB in MiB	1,024 MiB	IEC 80000-13
+100 Mbps in MB/s	12.5 MB/s	8 bits per byte
+2 acres in m^2	8,093.7128448 m²	1 acre = 43560 ft^2
+500 sq ft in square meters	46.45152 m²	0.3048^2
+90 minutes in hours	1.5 h	by hand
+2 weeks in days	14 days	by hand
+5 ft + 3 in	5.25 ft	12 in per ft
+1 km + 500 m	1.5 km	by hand
+100 km / 2 h	50 km/h	by hand
+60 km/h * 2 h	120 km	by hand
+180 deg in rad	3.1415926536 rad	Python math.pi
+25 mpg in l/100km	9.4085833333 L/100km	100 km / (25 mi/gal)
+1 hp in W	745.6998715823 W	550 ft lbf/s
+8 fl oz in ml	236.5882365 mL	1 US gal = 128 fl oz
+1/2 cup in tbsp	8 US tbsp	16 tbsp per cup
+350 f in c	176.6666666667 °C	(F - 32) * 5/9
+-40 C in F	-40 °F	C * 9/5 + 32
+37 celsius to fahrenheit	98.6 °F	C * 9/5 + 32
+# science units
+20 celsius in kelvin	293.15 K	K = C + 273.15
+5 eV in J	8.01088317e-19 J	SI 2019 definition of e
+500 nm in angstrom	5,000 Å	1 angstrom = 0.1 nm
+5 T in gauss	50,000 gauss	1 T = 10^4 G
+speed of light in km/s	299,792.458 km/s	SI definition of c
+50 kg * 9.8 m/s^2 in newtons	490 N	F = ma
+50 kg * 9.8 m/s^2	490 N	F = ma
+10 V * 2 A	20 W	P = VI
+12 V / 4 ohm	3 A	I = V/R
+1 atm in mmHg	759.9998917256 mmHg	NIST SP 811
+760 torr in atm	1 atm	1 torr = 1/760 atm
+1 / 5 s in Hz	0.2 Hz	f = 1/T
+5 um in nm	5,000 nm	SI prefixes
+2 kWh in MJ	7.2 MJ	1 kWh = 3.6 MJ
+500 kcal in kJ	2,092 kJ	1 cal = 4.184 J
+1 BTU in J	1,055.05585262 J	NIST SP 811
+1 erg in J	1e-7 J	CGS definition
+1 AU in km	149,597,870.7 km	IAU 2012 B2
+1 light year in km	9,460,730,472,580.8 km	c * 365.25 days
+5 mT in T	0.005 T	SI prefixes
+250 mL in cm^3	250 cm³	1 mL = 1 cm^3
+9.81 m/s2 in cm/s^2	981 cm/s²	SI prefixes
+planck constant * 5e14 Hz in eV	2.0678338485 eV	E = hf, CODATA exact
+speed of light / 500 nm in THz	599.584916 THz	f = c/wavelength
+boltzmann constant * 300 K in meV	25.8519997864 meV	E = kT, CODATA exact
+10 kPa in Pa	10,000 Pa	SI prefixes
+3 Ci in GBq	111 GBq	1 Ci = 3.7e10 Bq
+1 dyne in N	0.00001 N	CGS definition
+# fractions
+1/3 + 1/4	7/12	Python fractions
+2 3/8 + 1/4	2 5/8	Python fractions
+1/2 + 1/2	1	Python fractions
+3/4 * 2/3	1/2	Python fractions
+1/2 - 3/4	-1/4	Python fractions
+5/6 - 1/3	1/2	Python fractions
+1 1/2 * 3	4 1/2	Python fractions
+3 1/2 - 1 3/4	1 3/4	Python fractions
+7/8 / 2	7/16	Python fractions
+(1/2)^2	1/4	Python fractions
+1/2 of 80	40	Python fractions
+10/4	2 1/2	Python fractions
+1/3 + 1/6 + 1/2	1	Python fractions
+0.375 as fraction	3/8	Python fractions
+1.25 as a fraction	1 1/4	Python fractions
+22/7 - 3	1/7	Python fractions
+2/3 + 4	4 2/3	Python fractions
+7/12 as decimal	0.5833333333	Python fractions
+1/8 as %	12.5%	by hand
+3/8 in + 1/4 in	5/8 in	Python fractions
+# dates
+days until march 3	48 days	Python datetime
+days until jan 1	352 days	Python datetime
+days until december 25, 2026	345 days	Python datetime
+days since jan 1	13 days	Python datetime
+days since july 4 2025	194 days	Python datetime
+how many days until christmas	345 days	Python datetime
+days between march 3 and june 5	94 days	Python datetime
+days between 2024-02-28 and 2024-03-01	2 days	Python datetime
+days until tomorrow	1 day	Python datetime
+days between dec 20 and jan 5	16 days	Python datetime
+45 days from now	Sat, Feb 28, 2026	Python datetime
+2 weeks from today	Wed, Jan 28, 2026	Python datetime
+30 days ago	Mon, Dec 15, 2025	Python datetime
+today + 100 days	Fri, Apr 24, 2026	Python datetime
+10 days after feb 20	Mon, Mar 2, 2026	Python datetime
+3 weeks before june 1 2026	Mon, May 11, 2026	Python datetime
+3 months from today	Tue, Apr 14, 2026	Python datetime
+march 3 + 10 days	Fri, Mar 13, 2026	Python datetime
+what day is july 4 2026	Sat, Jul 4, 2026	Python datetime
+1 year after feb 29 2024	Fri, Feb 28, 2025	Python datetime
+weeks until march 4	7 weeks	49 days
+# time zones
+5pm london in boston	12:00 PM	Python zoneinfo
+9am in tokyo	11:00 PM	Python zoneinfo
+5pm london	12:00 PM	Python zoneinfo
+3:30pm new york in los angeles	12:30 PM	Python zoneinfo
+noon in paris	6:00 PM	Python zoneinfo
+time in tokyo	12:30 AM	Python zoneinfo
+time in sydney	2:30 AM	Python zoneinfo
+what time is it in berlin	4:30 PM	Python zoneinfo
+8am pst in est	11:00 AM	Python zoneinfo
+14:00 utc in boston	9:00 AM	Python zoneinfo
+6pm gmt to tokyo	3:00 AM	Python zoneinfo
+midnight london in new york	7:00 PM	Python zoneinfo
+7:45am mumbai in london	2:15 AM	Python zoneinfo
+now in uk	3:30 PM	Python zoneinfo
+9am sf in nyc	12:00 PM	Python zoneinfo
+11pm boston in singapore	12:00 PM	Python zoneinfo
+time in kathmandu	9:15 PM	Python zoneinfo
+9am + 90 minutes	10:30 AM	by hand
+hours between 9am and 5:30pm	8.5 hours	by hand
+# functions
+ln(e)	1	Python math
+sqrt(16)	4	Python math
+sqrt(2)	1.4142135624	Python math
+sqrt 81	9	Python math
+cbrt(27)	3	Python math
+log(1000)	3	Python math
+log2(8)	3	Python math
+log10(0.01)	-2	Python math
+ln(10)	2.302585093	Python math
+e^2	7.3890560989	Python math
+exp(1)	2.7182818285	Python math
+sin(30 deg)	0.5	Python math
+cos(pi)	-1	Python math
+sin(pi/6)	0.5	Python math
+sin(pi)	0	Python math
+tan(45°)	1	Python math
+abs(-5)	5	Python math
+abs(3 - 10)	7	Python math
+round(2.5)	3	Python math
+floor(-2.5)	-3	Python math
+ceil(2.1)	3	Python math
+2 pi	6.2831853072	Python math
+pi * 3^2	28.2743338823	Python math
+gcd(12, 18)	6	Python math
+lcm(4, 6)	12	Python math
+gcd of 12 and 18	6	Python math
+lcm of 4 and 6	12	Python math
+10 choose 3	120	Python math
+10 permutation 3	720	Python math
+half of 50	25	Python math
+square root of 144	12	Python math
+cube root of 27	3	Python math
+2 to the power of 10	1,024	Python math
+remainder of 17 divided by 5	2	Python math
+sqrt(3^2 + 4^2)	5	Python math
+mean of 3, 5 and 10	6	Python math
+median of 3, 5, 10	5	Python math
+5!	120	Python math
+std dev of 3, 5, 10	3.6055512755	Python math
+asin(0.5)	30°	sin 30 deg = 1/2
+255 in hex	0xFF	Python hex
+10 in binary	0b1010	Python bin
+0xff in decimal	255	Python int
+# money
+100 usd in eur	96.85 EUR	fixture rates
+$100 in eur	96.85 EUR	fixture rates
+50 eur in usd	51.63 USD	fixture rates
+20 gbp in usd	24.48 USD	fixture rates
+5000 jpy in usd	31.68 USD	fixture rates
+£20 + $10	28.17 GBP	fixture rates
+$80 + 20%	96 USD	fixture rates
+# no answer
+safari	nil	no answer
+terminal 2	nil	no answer
+1password	nil	no answer
+messages	nil	no answer
+mean of apples	nil	no answer
+5 kg in seconds	nil	no answer
+42	nil	no answer
+5 kg	nil	no answer
+-3	nil	no answer
+5%	nil	no answer
+007	nil	no answer
+	nil	no answer
+   	nil	no answer
+1/0	nil	no answer
+5 m + 3 s	nil	no answer
+2 +	nil	no answer
+(2 + 3	nil	no answer
+2 3	nil	no answer
+5 in cm	nil	no answer
+555-1234	nil	no answer
+2026-12-26	nil	no answer
+192.168.1.1	nil	no answer
+sin(30)	nil	no answer
+5 minutes in tokyos	nil	no answer
+5 kg in apples	nil	no answer
+100 usd in xyz	nil	no answer
+8/2(2+2)	nil	no answer
+2^1/2	nil	no answer
+12 / 3/4	nil	no answer
+tan(90 deg)	nil	no answer
+ln(0)	nil	no answer
+sqrt(-1)	nil	no answer
+time in springfield	nil	no answer
+time in usa	nil	no answer
+5pm edt in boston	nil	no answer
+days until apples	nil	no answer
+days until feb 30	nil	no answer
+three times four plus two	nil	no answer
+10 mw in kw	nil	no answer
+20 C + 5 C	nil	no answer
+-300 C in F	nil	no answer
+0/0	nil	no answer
+1,5 + 2	nil	no answer
+255.5 in hex	nil	no answer
+-5 in hex	nil	no answer
+5 C in seconds	nil	no answer
+4k	nil	no answer
+1080p	nil	no answer
+word	nil	no answer
+excel 2019	nil	no answer
+5e	nil	no answer
+e	nil	no answer
+office 365 + 1	nil	no answer
+5 apples + 3	nil	no answer
+half	nil	no answer
+choose	nil	no answer
+50 usd * 2 eur	nil	no answer
+1e-400 * 2	nil	no answer
+1e-200 * 1e-200	nil	no answer
+10^-400	nil	no answer
+24 hour fitness	nil	no answer
+4 in a row	nil	no answer
+3 on 5	nil	no answer
+5pm	nil	no answer
+notes in boston	nil	no answer
+9:30 in tokyo	nil	no answer
+5 pounds in usd	nil	no answer
+days until 3/4/2027	nil	no answer
+10 divided	nil	no answer
+% of 5	nil	no answer
+as fraction	nil	no answer
+in	nil	no answer
+time in	nil	no answer
+# extreme exponents, implied products and order
+1e-9223372036854775808	nil	no answer
+2 * 1e-9223372036854775808	nil	no answer
+1e9223372036854775807 * 2	nil	no answer
+2(3)^2	18	Python fractions
+2(3+4)^2	98	Python fractions
+10 - 2(3)^2	-8	Python fractions
+5^2(3)	75	Python fractions
+2^3(4)	32	Python fractions
+-2(3)^2	-18	Python fractions
+200/50%	400	Python fractions
+100/4%	2,500	Python fractions
+50/200%	25	Python fractions
+0x10	16	Python fractions
+0x100 + 1	257	Python fractions
+0 x 10	0	Python fractions
+10x10	100	Python fractions
+1000(1.05)^10	1,628.8946267774	Python fractions
+4pi^2	39.4784176044	Python math
+2pi^2	19.7392088022	Python math
+2^2pi	12.5663706144	Python math
+3(2)pi	18.8495559215	Python math
+1/2(3)	nil	no answer
+8/2(3)^2	nil	no answer
+4/2pi	nil	no answer
+17 mod 5(2)	nil	no answer
+1/2%	nil	no answer
+0x	nil	no answer
+0xg	nil	no answer
+5 mPa in Pa	0.005 Pa	SI prefixes
+5 mHz in Hz	0.005 Hz	SI prefixes
+5 MV in V	5,000,000 V	SI prefixes
+5 MA in A	5,000,000 A	SI prefixes
+5 ML in L	5,000,000 L	SI prefixes
+5 Mg in kg	5,000 kg	SI prefixes
+3 MPa in kPa	3,000 kPa	SI prefixes
+5 KM in m	5,000 m	SI prefixes
+5 kpa in Pa	5,000 Pa	SI prefixes
+3 Pm in m	3,000,000,000,000,000 m	SI prefixes
+5 mpa in Pa	nil	no answer
+5 mB in B	nil	no answer
+5 Pb in GB	nil	no answer
+days between dec 20 and jan 5 2026	16 days	Python datetime
+days between nov 1 and feb 1 2026	92 days	Python datetime
+days between march 3 and june 5 2027	94 days	Python datetime
+days from christmas to jan 5 2026	11 days	Python datetime
+5000 years ago	nil	no answer
+2100 years ago	nil	no answer
+time in san jose	7:30 AM	Python zoneinfo
+time in cambridge	10:30 AM	Python zoneinfo
+time in birmingham	9:30 AM	Python zoneinfo
+time in portland	7:30 AM	Python zoneinfo
+time in manchester	3:30 PM	Python zoneinfo
+time in athens	5:30 PM	Python zoneinfo
+time in paris	4:30 PM	Python zoneinfo
+time in london	3:30 PM	Python zoneinfo
+time in vancouver	7:30 AM	Python zoneinfo
+time in melbourne	2:30 AM	Python zoneinfo
+time in dublin	3:30 PM	Python zoneinfo
+time in rome	4:30 PM	Python zoneinfo
+time in ontario	10:30 AM	Python zoneinfo
+time in hyderabad	9:00 PM	Python zoneinfo
+2026-12	2,014	Python
+12/2026	6/1013	Python
+2026/12	168 5/6	Python
+12-2026	-2,014	Python
+1/2026	1/2026	Python
+12/25	12/25	Python fractions
+24/7	3 3/7	Python fractions
+12-25	-13	Python fractions
+9-5	4	Python fractions
+200 calories in kJ	836.8 kJ	1 food calorie = 4184 J
+200 cal in J	836.8 J	1 cal = 4.184 J
+0.5 + 1/4	3/4	Python fractions
+1.5 * 1/3	1/2	Python fractions
+1/2 of 15 usd	7.50 USD	by hand
+# money with units and discounts
+10/2.5	4	Python fractions
+45/1.5	30	Python fractions
+10/2^2	2.5	Python fractions
+100/10/2	5	Python fractions
+(1+2)(3+4)	21	Python fractions
+10 sqrt(4)	20	Python fractions
+2√9	6	Python fractions
+(2+3)x4	20	Python fractions
+(2 + 3) times 4	20	Python fractions
+(5+3) divided by 2	4	Python fractions
+(2+3) squared	25	Python fractions
+20 percent of 50	10	Python fractions
+quarter of 80	20	Python fractions
+a third of 90	30	Python fractions
+twice 15	30	Python fractions
+double 15 + 1	31	Python fractions
+5! / 3!	20	Python fractions
+5! + 1	121	Python fractions
+10/5!	0.0833333333	Python fractions
+(2+1)! * 2	12	Python fractions
+2^3!	64	Python fractions
+average of 1,200 and 1,300	1,250	Python fractions
+sum of 1,200, 1,300 and 2,400	4,900	Python fractions
+2^10/2^2	256	Python fractions
+3/4^2	0.1875	Python fractions
+(1+2)/3/4	0.25	Python fractions
+half of 2(3)	3	Python fractions
+(1/3 + 1/4) as fraction	7/12	Python fractions
+3 hours at $15/hour	45 USD	by hand
+$15/hour * 3 hours	45 USD	by hand
+$15 per hour * 90 minutes	22.50 USD	by hand
+$10 for lunch + 15% tip	11.50 USD	by hand
+4 at $2.50	10 USD	by hand
+2 h at 60 mph	120 mi	by hand
+£5 in $	6.12 USD	fixture rates
+5 foot 10 in cm	177.8 cm	exact definitions
+5 ft 10 in to cm	177.8 cm	exact definitions
+5'10 in cm	177.8 cm	exact definitions
+5 Nm in J	5 J	exact definitions
+5 mcg in mg	0.005 mg	exact definitions
+20 J in Nm	20 N·m	exact definitions
+time in arizona	8:30 AM	Python zoneinfo
+time difference between boston and london	5 hours	Python zoneinfo
+time difference between london and mumbai	5.5 hours	Python zoneinfo
+time difference between boston and nyc	0 hours	Python zoneinfo
+12/25/2026	nil	no answer
+12/25/26	nil	no answer
+1/2/3	0.1666666667	Python
+2026/12/26	nil	no answer
+3/4/2027 + 5	nil	no answer
+12 / 3/4.5	nil	no answer
+10/2.5(2)	nil	no answer
+5!!	nil	no answer
+-3!	nil	no answer
+2.5! + 1	nil	no answer
+40! / 39!	nil	no answer
+5 at 3	nil	no answer
+100 km at 60 km/h	nil	no answer
+$10 for 3 people	nil	no answer
+$10 for lunch	nil	no answer
+5 ft 14 in cm	nil	no answer
+average of 100,200 and 300,400	nil	no answer
+quarter	nil	no answer
+twice	nil	no answer
+time difference between boston and springfield	nil	no answer
+# repeated division
+$80 - 25% off	60 USD	Python
+10/2.5 kg	nil	reads two ways
+$15/$3/hour	nil	reads two ways
+20% off $50	40 USD	Python
+$80 - 25% off + $5	65 USD	Python
+# mixed cases
+2000/5	400	Python
+7/2/2	1.75	Python
+12/3/4	1	Python
+2026-12-27	nil	a date
+2026/1/5	nil	a date
+25/12/2026	nil	a date
+10/10/26	nil	a date
+three quarters of 80	60	Python
+two thirds of 9	6	Python
+half a mile in km	0.804672 km	exact definition
+half an hour in minutes	30 min	exact definition
+two quarters	nil	no answer
+half a	nil	no answer
+$10 for team lunch + 15% tip	11.50 USD	Python
+$10 for a cab to the airport + 15% tip	nil	no answer
+$10 for two days + 15%	nil	no answer
+$10 for lunch each + 15%	nil	no answer

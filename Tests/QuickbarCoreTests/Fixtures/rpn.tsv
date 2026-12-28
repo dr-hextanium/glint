@@ -1,0 +1,294 @@
+# inline
+3 4 +	7	3 + 4	3+4
+3 4 -	-1	3 - 4	3-4
+3 4 *	12	3 × 4	3*4
+3 4 /	0.75	3 ÷ 4	0.75
+3 4 ×	12	3 × 4	other sign
+3 4 ÷	0.75	3 ÷ 4	other sign
+3 4 −	-1	3 - 4	other sign
+2 3 ^	8	2^3	2*2*2
+2 3 **	8	2^3	2*2*2
+17 5 mod	2	17 mod 5	17-15
+3 4 + 2 *	14	(3 + 4) × 2	7*2
+2 3 4 + *	14	2 × (3 + 4)	2*7
+5 1 2 + 4 * + 3 -	14	5 + (1 + 2) × 4 - 3	5+12-3
+1 2 3 + +	6	1 + 2 + 3	6
+1 2 3 - -	2	1 - (2 - 3)	1+1
+1 2 3 + -	-4	1 - (2 + 3)	1-5
+10 3 - 2 -	5	10 - 3 - 2	7-2
+24 4 / 2 /	3	24 ÷ 4 ÷ 2	6/2
+24 4 2 / /	12	24 ÷ (4 ÷ 2)	24/2
+24 4 2 * /	3	24 ÷ (4 × 2)	24/8
+3 4 2 * +	11	3 + 4 × 2	3+8
+2 3 2 ^ ^	512	2^3^2	2^9
+2 3 ^ 2 ^	64	(2^3)^2	8^2
+2 3 ^ 4 *	32	2^3 × 4	8*4
+3 4 + 2 ^	49	(3 + 4)^2	7^2
+2 1 2 + ^	8	2^(1 + 2)	2^3
+5 17 6 mod *	25	5 × (17 mod 6)	5*5
+17 6 mod 5 *	25	17 mod 6 × 5	5*5
+15 7 + 5 mod	2	(15 + 7) mod 5	22-20
+3 4+	7	3 + 4	glued operator
+3 4 + 2*	14	(3 + 4) × 2	glued operator
+  3   4   +  	7	3 + 4	spaces
+3 4 + =	7	3 + 4	equals sign
+-5 3 +	-2	-5 + 3	-2
+5 -3 +	2	5 + -3	5-3
+-5 -3 *	nil		unfinished infix
+-5 2 ^	25	(-5)^2	25
+2 -2 ^	nil		unfinished infix
+−5 3 +	-2	-5 + 3	real minus
+0.1 0.2 +	0.3	0.1 + 0.2	exact
+.5 2 *	1	.5 × 2	1
+1e3 2 *	2,000	1e3 × 2	2000
+1.5e-3 1000 *	1.5	1.5e-3 × 1000	1.5
+1,234 1 +	1,235	1,234 + 1	1235
+1,000,000 2 /	500,000	1,000,000 ÷ 2	500000
+0 5 +	5	0 + 5	5
+0 5 /	0	0 ÷ 5	0
+1/3 1/4 +	7/12	1/3 + 1/4	4/12+3/12
+1/3 1/4 -	1/12	1/3 - 1/4	4/12-3/12
+3/8 2 *	3/4	3/8 × 2	6/8
+3/4 3/8 /	2	3/4 ÷ (3/8)	3/4*8/3
+1/2 1/2 *	1/4	1/2 × 1/2	1/4
+1/2 2 ^	1/4	(1/2)^2	1/4
+4 1/2 ^	nil		unfinished infix
+-3/8 1/8 +	-1/4	-3/8 + 1/8	-2/8
+2 3/8 +	2 3/8	2 + 3/8	2.375
+12/25 1 +	1 12/25	12/25 + 1	1.48
+1 3 / 3 *	1	1 ÷ 3 × 3	exact
+9 sqrt	3	sqrt(9)	3*3
+9 SQRT	3	sqrt(9)	case
+3 4 + sqrt	2.6457513111	sqrt(3 + 4)	root of 7
+3 sq 4 sq + sqrt	5	sqrt(3^2 + 4^2)	3 4 5 triangle
+27 cbrt	3	cbrt(27)	3^3
+1 ln	0	ln(1)	0
+e ln	1	ln(e)	1
+1000 log	3	log10(1000)	10^3
+1000 log10	3	log10(1000)	10^3
+8 log2	3	log2(8)	2^3
+0 exp	1	exp(0)	e^0
+1 exp	2.7182818285	exp(1)	e
+-5 abs	5	abs(-5)	5
+2.5 round	3	round(2.5)	half away from zero
+2.7 floor	2	floor(2.7)	2
+2.1 ceil	3	ceil(2.1)	3
+0 sin	0	sin(0)	0
+30 deg sin	0.5	sin(30°)	1/2
+60 deg cos	0.5	cos(60°)	1/2
+45 deg tan	1	tan(45°)	1
+pi 2 / sin	1	sin(π ÷ 2)	1
+pi cos	-1	cos(π)	-1
+pi 4 / tan	1	tan(π ÷ 4)	1
+1 asin	90°	asin(1)	quarter turn
+0 acos	90°	acos(0)	quarter turn
+1 atan	45°	atan(1)	eighth turn
+1 arctan	45°	atan(1)	eighth turn
+0 sinh	0	sinh(0)	0
+0 cosh	1	cosh(0)	1
+0 tanh	0	tanh(0)	0
+5 !	120	5!	120
+5!	120	5!	120
+5! 3! /	20	5! ÷ 3!	120/6
+3 2 + !	120	(3 + 2)!	5!
+0 !	1	0!	1
+5 neg	-5	-5	-5
+5 chs	-5	-5	-5
+3 4 + neg	-7	-(3 + 4)	-7
+-5 neg	5	-(-5)	5
+2 2 ^ neg	-4	-2^2	-4
+4 inv	0.25	1 ÷ 4	1/4
+3/8 inv	2 2/3	1 ÷ (3/8)	8/3
+1 2 + inv 3 *	1	1 ÷ (1 + 2) × 3	1
+5 sq	25	5^2	25
+pi 2 *	6.2831853072	π × 2	2 pi
+2 pi *	6.2831853072	2 × π	2 pi
+2 π *	6.2831853072	2 × π	2 pi
+e 1 *	2.7182818285	e × 1	e
+5 dup *	25	5 × 5	25
+3 10 swap -	7	10 - 3	7
+3 10 swap /	3.3333333333	10 ÷ 3	3.33
+3 4 9 drop +	7	3 + 4	7
+3 4 over + +	10	3 + 4 + 3	3+7
+1 2 3 rot - -	0	2 - (3 - 1)	2-2
+1 2 clear 3 4 +	7	3 + 4	7
+1 2 3 4 sum	10	1 + 2 + 3 + 4	10
+1 2 3 4 product	24	1 × 2 × 3 × 4	24
+1 2 3 6 mean	3	(1 + 2 + 3 + 6) ÷ 4	12/4
+4 9 2 min	nil		could be 2 minutes
+4 9 2 max	9	max(4, 9, 2)	9
+3 4 sum 2 *	14	(3 + 4) × 2	14
+3 4 min 2 *	6	min(3, 4) × 2	6
+1 2 + 4 product	12	(1 + 2) × 4	12
+10 1 2 - 3 product	-30	10 × (1 - 2) × 3	-30
+1/3 1/4 sum	7/12	1/3 + 1/4	7/12
+5 km 300 m +	5.3 km	5 km + 300 m	5.3
+5km 300m +	5.3 km	5 km + 300 m	5.3
+300 m 5 km +	5,300 m	300 m + 5 km	5300
+5 km 2 *	10 km	5 km × 2	10
+5 min 30 s +	5.5 min	5 min + 30 s	5.5
+2 h 30 min +	2.5 h	2 h + 30 min	2.5
+5 min 3 *	15 min	5 min × 3	15
+5 km 300 m min	300 m	min(5 km, 300 m)	300 m is less
+5 km 300 m max	5 km	max(5 km, 300 m)	5 km is more
+10 2.5 kg /	4 /kg	10 ÷ (2.5 kg)	10/2.5
+100 km 2 h /	50 km/h	100 km ÷ (2 h)	50
+50 kg 9.8 m/s^2 *	490 N	50 kg × 9.8 m/s²	490
+3 m 2 ^	9 m²	(3 m)^2	9
+3 m sq	9 m²	(3 m)^2	9
+2 m² 3 *	6 m²	2 m² × 3	6
+2 m2 3 *	6 m²	2 m² × 3	6
+6 in 2 in +	8 in	6 in + 2 in	8
+-5 km abs	5 km	abs(-5 km)	5
+10 m 5 m /	2	10 m ÷ (5 m)	2
+$5 $3 +	8 USD	$5 + $3	8
+5 usd 3 usd +	8 USD	5 USD + 3 USD	8
+3	nil		no operator
+3 4	nil		unfinished without the mode
++	nil		no number
+3 +	nil		one operand missing
++ 3 4	nil		prefix
+3 4 + +	nil		one operand missing
+3 4 5 +	nil		left over
+5 - 3 +	nil		unfinished infix
+5 - 3 -	nil		unfinished infix
+3 0 /	nil		division by zero
+3 0 mod	nil		division by zero
+0 inv	nil		division by zero
+-7 3 mod	nil		languages disagree
+3 4 foo	nil		unknown word
+3 foo +	nil		unknown word
+-4 sqrt	nil		no real root
+0 ln	nil		no logarithm
+30 sin	nil		degrees or radians
+2 asin	nil		out of range
+3!!	nil		could be a double factorial
+2.5 !	nil		not whole
+34 !	nil		too large
+0 0 ^	nil		undefined
+5 km 3 kg +	nil		different kinds
+5 km 3 +	nil		one has no unit
+20 °C 5 °C +	nil		points on a scale
+200 15 %	nil		only in the mode
+5 sum	nil		one value
+1 2 drop	nil		calculates nothing
+3 4 + 5 drop	nil		does not end with an operator
+dup 3 +	nil		no number first
+12 25	nil		a date
+2 3/8	nil		a mixed number, no calculation
+2 3/8 5	nil		left over
+555-1234 1 +	nil		a phone number
+555 1234	nil		a phone number
+12/25/2026 1 +	nil		a date
+2026-12-26 1 +	nil		a date
+10/2.5 1 +	nil		infix inside
+5^2 3 +	nil		infix inside
+1,23 1 +	nil		not grouped right
+1.2.3 1 +	nil		a version
+3 +4	7	3 + 4	infix
+10/5! 3 *	nil		infix inside
+1/2^ 3 *	nil		infix inside
+1/3 1/4+	7/12	1/3 + 1/4	glued operator
+3 7 5 mod 2 * *	12	3 × (7 mod 5 × 2)	3*4
+rpn	nil		the command
+rpn 3	nil		one number
+2 3/8 *	nil		unfinished infix, 2 3/8 times
+2 3/8 -	nil		unfinished infix
+7 1/2 /	nil		unfinished infix, 7 1/2 over
+2 3/	nil		unfinished fraction
+3 4 2/ +	5	3 + 4 ÷ 2	3+2
+2 3/8 + 1/	nil		unfinished fraction
+2 3/8 + 1 /	nil		unfinished infix
+5 -3 -	nil		unfinished infix, 5-3-
+5 -3 *	nil		unfinished infix
+5 -3 mod	nil		unfinished infix
+5 -3 2 * +	-1	5 + -3 × 2	5-6
+2 h 30 min *	nil		unfinished infix
+2 h 30 min -	nil		unfinished infix
+5 ft 10 in -	nil		unfinished infix
+5 ft 10 in +	5.8333333333 ft	5 ft + 10 in	70/12
+5 km 300 m /	nil		unfinished infix
+2 pi *	6.2831853072	2 × π	the same either way
+4 min 2 min min *	nil		one operand missing
+2 min 3 min min	2 min	min(2 min, 3 min)	2
+6 m/min 4 m/min min	4 m/min	min(6 m/min, 4 m/min)	4
+10 20 min	nil		could be 20 minutes
+1 30 min	nil		could be 30 minutes
+10 20 max	20	max(10, 20)	20
+4 minutes 2 minutes min *	nil		one operand missing
+4 mins 2 mins min *	nil		one operand missing
+4 min 2 minute min *	nil		one operand missing
+2 minutes 3 minutes min	2 min	min(2 min, 3 min)	2
+$20 -3 *	nil		unfinished infix, $20 - 3 * $2
+6 kg -0.5 *	nil		unfinished infix
+20 m -3 s /	nil		unfinished infix
+20 m -3 * 2 *	nil		unfinished infix, 20 m - 3 * 2 * 1 m
+3 4 + -2 *	nil		a glued minus before the last sign
+2 3/8 + 3 m *	nil		unfinished infix, 2 3/8 + 3 m * 2 / (1 m)
+2 3/8 * sqrt	nil		unfinished infix, 2 3/8 * sqrt(4)
+2 3/8 * sq	nil		unfinished infix
+2 3/8 + sqrt	nil		unfinished infix
+20 m -3 * sq	nil		unfinished infix
+20 m -3 * abs sqrt	nil		unfinished infix
+3 4 + sqrt	2.6457513111	sqrt(3 + 4)	7^0.5
+3 sq -2 +	7	3^2 + -2	9-2
+100 km 2 h / 3 *	150 km/h	100 km ÷ (2 h) × 3	150
+4 sq ft 3 *	12 sq ft	4 sq ft × 3	12
+# forced
+rpn $20 -3 *	-60 USD	$20 × -3	-60
+rpn 2 3/8 * sqrt	0.8660254038	sqrt(2 × 3/8)	0.75^0.5
+rpn 2 3/8 *	3/4	2 × 3/8	6/8
+rpn 5 -3 -	8	5 - -3	8
+rpn 100 -20	-20	100, -20	stack
+rpn 10 20 min	10	min(10, 20)	10
+rpn 17 6 mod 15 %	0.75	15% of (17 mod 6)	5*0.15
+rpn 3 4	4	3, 4	stack
+RPN 3 4 +	7	3 + 4	7
+rpn 200 15 %	30	15% of 200	30
+rpn 3+4	nil		not RPN
+# mode
+$20 -3 *	-60 USD	$20 × -3	-60
+-5 -3 *	15	-5 × -3	15
+2 -2 ^	0.25	2^-2	1/4
+4 1/2 ^	2	4^(1/2)	root of 4
+2 3/8 *	3/4	2 × 3/8	6/8
+7 1/2 /	14	7 ÷ (1/2)	14
+2 3/	0.6666666667	2 ÷ 3	2/3
+5 -3 -	8	5 - -3	8
+2 h 30 min -	1.5 h	2 h - 30 min	1.5
+4 9 2 min	2	min(4, 9, 2)	2
+100 -20	80	100 - 20	infix
+8 -3 -2	3	8 - 3 - 2	infix
+100 -20 +	80	100 + -20	80
+100 -20 -	120	100 - -20	120
+3 4 -5	-5	3, 4, -5	stack, no infix
+-3 4	4	-3, 4	stack, only the first is negative
+3 4 + -5	-5	3 + 4, -5	stack
+1/3 drop 3 4 /	0.75	3 ÷ 4	the fraction is gone
+3 4	4	3, 4	stack
+3 4 +	7	3 + 4	7
+3 4 + 5	5	3 + 4, 5	stack
+2 3/8	3/8	2, 3/8	stack
+12 25	25	12, 25	stack
+2 pi	3.1415926536	2, π	stack
+10/5!	0.0833333333	10 ÷ 5!	infix, 1/12
+5 km 300 m	300 m	5 km, 300 m	stack
+200 15 %	30	15% of 200	30
+200 15%	30	15% of 200	30
+200 15 % 5 +	35	15% of 200 + 5	35
+200 10 5 + %	30	(10 + 5)% of 200	30
+80 usd 25 %	20 USD	25% of 80 USD	20
+3 4 + 5 drop	7	3 + 4	7
+1 2 drop	1	1	stack
+10 2.5 kg /	4 /kg	10 ÷ (2.5 kg)	4
+2 + 3	5	2 + 3	infix
+2 3/8 + 1/4	2 5/8	2 3/8 + 1/4	infix
+5 ft 10 in + 3 in	6.0833333333 ft	5 ft 10 in + 3 in	infix, 73/12
+15% of 80	12	15% of 80	infix
+mean of 3, 5 and 10	6	mean of 3, 5, 10	infix
+5	nil		one number
+5 km	nil		one number
+5 - 3 +	nil		neither
+3 +	nil		neither
+200 15 km %	nil		a share has no unit
+3 4 foo	nil		unknown word
