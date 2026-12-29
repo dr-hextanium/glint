@@ -533,3 +533,46 @@ noon - midnight	12 hours	by hand
 2026-12-28*2	nil	by hand
 -2026-12-28	nil	by hand
 2026-12-28/2027-01-05	nil	by hand
+# a time in a place, moved
+time in hawaii + 3 hours	10:00 AM	Python zoneinfo
+time in hawaii - 90 minutes	5:30 AM	Python zoneinfo
+time in hawaii plus 3 hours	10:00 AM	Python zoneinfo
+time in hawaii minus 3 hours	4:00 AM	Python zoneinfo
+time in hawaii+3 hours	10:00 AM	Python zoneinfo
+time in hawaii + 3h	10:00 AM	Python zoneinfo
+what time is it in hawaii + 3 hours	10:00 AM	Python zoneinfo
+hawaii time + 3 hours	10:00 AM	Python zoneinfo
+now in hawaii + 3 hours	10:00 AM	Python zoneinfo
+time in hawaii in 3 hours	10:00 AM	Python zoneinfo
+what time will it be in hawaii in 3 hours	10:00 AM	Python zoneinfo
+time in hawaii + 3 hours - 30 minutes	9:30 AM	Python zoneinfo
+time in hawaii + 1 hour 30 minutes	8:30 AM	Python zoneinfo
+time in hawaii + 20 hours	3:00 AM	Python zoneinfo
+3 hours from now in hawaii	10:00 AM	Python zoneinfo
+in 3 hours in hawaii	10:00 AM	Python zoneinfo
+now + 3 hours in hawaii	10:00 AM	Python zoneinfo
+2 hours ago in tokyo	12:00 AM	Python zoneinfo
+9am + 2 hours in tokyo	1:00 AM	Python zoneinfo
+5pm london + 3 hours	3:00 PM	Python zoneinfo
+5pm london in tokyo + 3 hours	5:00 AM	Python zoneinfo
+5pm london + 3 hours in tokyo	5:00 AM	Python zoneinfo
+time in hawaii + 3 hours in tokyo	5:00 AM	Python zoneinfo
+3 hours after 5pm london	3:00 PM	Python zoneinfo
+2 hours before 5pm in tokyo	5:00 AM	Python zoneinfo
+time in tokyo at 5pm	7:00 AM	Python zoneinfo
+what time is it in tokyo at 5pm london	2:00 AM	Python zoneinfo
+time in hawaii + 3	nil	by hand
+time in hawaii +	nil	by hand
+time in hawaii + 3 h in	nil	by hand
+time in hawaii + 3 km	nil	by hand
+time in hawaii + 3 days	nil	by hand
+time in nowhereville + 3 hours	nil	by hand
+time in hawaii + 3 hours in nowhereville	nil	by hand
+time in hawaii in 3	nil	by hand
+time in hawaii at	nil	by hand
+time in hawaii at 5	nil	by hand
+time in hawaii + tokyo	nil	by hand
+time in hawaii * 2	nil	by hand
+time in hawaii + 9999999999999 hours	nil	by hand
+5pm london - 3pm	nil	by hand
+time in hawaii + 5pm	nil	by hand

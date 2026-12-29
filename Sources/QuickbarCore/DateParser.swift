@@ -19,15 +19,29 @@ struct DateParser {
         let text = questionBody(input)
         guard text.count <= 100, !NumberText(locale: locale).isAmbiguous(input) else { return nil }
         guard text.contains(where: \.isLetter) else { return numericAnswer(text) ?? hoursBetween(text) }
-        return timeDifference(text) ?? timeInPlace(text) ?? clockInPlace(text) ?? clockArithmetic(text) ?? hoursBetween(text)
+        return timeDifference(text) ?? placedTime(text).map(clockAnswer) ?? clockArithmetic(text).map(clockAnswer)
+            ?? movedTime(text).map(clockAnswer) ?? hoursBetween(text)
             ?? dayAnswer(text, isOneWord: !input.trimmingCharacters(in: .whitespaces).contains(where: \.isWhitespace))
     }
 
     // MARK: Time zones
 
-    private func timeInPlace(_ text: String) -> Answer? {
+    /// A moment, and the place whose clock shows it.
+    struct PlacedTime {
+        var moment: Date
+        /// The day that `next day` counts from.
+        let start: Date
+        let source: TimeZone
+        var target: TimeZone
+        var readAs: String
+        var places: [Place]
+    }
+
+    func placedTime(_ text: String) -> PlacedTime? { timeInPlace(text) ?? clockInPlace(text) }
+
+    private func timeInPlace(_ text: String) -> PlacedTime? {
         var place: Substring?
-        for opening in ["what time is it in ", "current time in ", "time in ", "time now in ", "now in "]
+        for opening in ["what time is it in ", "what time will it be in ", "current time in ", "time in ", "time now in ", "now in "]
         where text.hasPrefix(opening) {
             place = text.dropFirst(opening.count)
             break
@@ -35,7 +49,9 @@ struct DateParser {
         if place == nil, text.hasSuffix(" time") { place = text.dropLast(" time".count) }
         guard let place, let found = Place.named(String(place), at: now, region: region), found.isValid(at: now)
         else { return nil }
-        return clockAnswer(now, in: found.zone, from: calendar.timeZone, readAs: "time in \(found.name)", places: [found])
+        return PlacedTime(
+            moment: now, start: now, source: calendar.timeZone, target: found.zone, readAs: "time in \(found.name)",
+            places: [found])
     }
 
     /// `time difference between boston and london`
@@ -57,7 +73,7 @@ struct DateParser {
     }
 
     /// `5pm london in boston`, `5pm in london`, `5pm london`.
-    private func clockInPlace(_ text: String) -> Answer? {
+    private func clockInPlace(_ text: String) -> PlacedTime? {
         guard let (clock, rest) = Clock.prefix(of: text), !rest.isEmpty else { return nil }
         var from = rest
         var to: String?
@@ -98,12 +114,12 @@ struct DateParser {
         local.timeZone = source.zone
         guard let moment = date(clock, on: now, local), source.isValid(at: moment),
               target.isValid(at: moment) else { return nil }
-        return clockAnswer(
-            moment, in: target.zone, from: source.zone,
+        return PlacedTime(
+            moment: moment, start: moment, source: source.zone, target: target.zone,
             readAs: "\(timeText(moment, source.zone)) \(source.name) in \(target.name)", places: [source, target])
     }
 
-    private var region: String { locale.region?.identifier ?? "" }
+    var region: String { locale.region?.identifier ?? "" }
 
     private var here: Place {
         let city = calendar.timeZone.identifier.split(separator: "/").last ?? "here"
@@ -124,23 +140,23 @@ struct DateParser {
         return matches(date) && !others ? date : nil
     }
 
-    private func clockAnswer(
-        _ moment: Date, in zone: TimeZone, from source: TimeZone, readAs: String, places: [Place]
-    ) -> Answer {
-        let time = timeText(moment, zone)
+    private func clockAnswer(_ placed: PlacedTime) -> Answer {
+        let time = timeText(placed.moment, placed.target)
         var notes: [String] = []
-        switch dayNumber(moment, zone) - dayNumber(moment, source) {
-        case 1...: notes = ["next day"]
-        case ..<0: notes = ["previous day"]
-        default: break
+        switch dayNumber(placed.moment, placed.target) - dayNumber(placed.start, placed.source) {
+        case 0: break
+        case 1: notes = ["next day"]
+        case -1: notes = ["previous day"]
+        default: notes = [dateText(placed.moment, in: placed.target)]
         }
+        let places = placed.places
         for (index, place) in places.enumerated() {
             guard let name = place.fullName, !notes.contains("from " + name) else { continue }
             // The time is in the last place.
             notes.append(index < places.count - 1 ? "from " + name : places.count > 1 ? "in " + name : name)
         }
         return Answer(
-            display: time, plain: time, readAs: readAs,
+            display: time, plain: time, readAs: placed.readAs,
             note: notes.isEmpty ? nil : notes.joined(separator: ", "))
     }
 
@@ -158,7 +174,7 @@ struct DateParser {
     // MARK: Clock times
 
     /// `9am + 90 minutes`, `now + 2 hours`, `2 hours from now`, `20 minutes ago`, `in 1 day 3 hours`, `2 hours before 5pm`.
-    private func clockArithmetic(_ text: String) -> Answer? {
+    func clockArithmetic(_ text: String) -> (start: Date, end: Date, readAs: String)? {
         var start: Date?
         var rest = ""
         var sign = 1
@@ -190,13 +206,19 @@ struct DateParser {
         }
         // `now + 2 days` is a day.
         guard let start, let span = DateSpan(rest), span.hasTime, isNow || !span.hasDays,
-              let day = calendar.date(byAdding: DateComponents(month: span.months * sign), to: start),
+              let end = move(start, by: span, sign, calendar) else { return nil }
+        return (start, end, "\(timeText(start, calendar.timeZone)) \(sign < 0 ? "-" : "+") \(rest)")
+    }
+
+    func move(_ start: Date, by span: DateSpan, _ sign: Int, _ calendar: Calendar) -> Date? {
+        guard let day = calendar.date(byAdding: DateComponents(month: span.months * sign), to: start),
               let day = calendar.date(byAdding: DateComponents(day: span.days * sign), to: day) else { return nil }
         let end = day + Double(sign * span.minutes * 60)
-        guard (1900...9999).contains(calendar.component(.year, from: end)) else { return nil }
-        return clockAnswer(
-            end, in: calendar.timeZone, onDayOf: start,
-            readAs: "\(timeText(start, calendar.timeZone)) \(sign < 0 ? "-" : "+") \(rest)")
+        return (1900...9999).contains(calendar.component(.year, from: end)) ? end : nil
+    }
+
+    private func clockAnswer(_ times: (start: Date, end: Date, readAs: String)) -> Answer {
+        clockAnswer(times.end, in: calendar.timeZone, onDayOf: times.start, readAs: times.readAs)
     }
 
     func clockAnswer(_ end: Date, in zone: TimeZone, onDayOf start: Date, readAs: String) -> Answer {
@@ -248,10 +270,10 @@ struct DateParser {
 
     // MARK: Days
 
-    func dateText(_ date: Date) -> String {
+    func dateText(_ date: Date, in zone: TimeZone? = nil) -> String {
         var style = Date.FormatStyle(date: .abbreviated, time: .omitted).locale(locale)
         style.calendar = calendar
-        style.timeZone = calendar.timeZone
+        style.timeZone = zone ?? calendar.timeZone
         return date.formatted(style)
     }
 }
