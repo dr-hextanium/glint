@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds build/Quickbar.app, signed with a local signing identity, or ad hoc with --adhoc.
+# Builds build/Glint.app, signed with a local signing identity, or ad hoc with --adhoc.
 # With several identities, name one with --identity or in the file .signing-identity, which git ignores.
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -63,7 +63,7 @@ if ! [[ "$VERSION" =~ ^[0-9]+(\.[0-9]+){0,2}$ ]]; then
     exit 1
 fi
 
-APP=build/Quickbar.app
+APP=build/Glint.app
 
 # A bad app must not be left for install.sh.
 fail() {
@@ -74,23 +74,23 @@ fail() {
 
 # Replacing an app while it runs breaks it.
 refuse_if_running() {
-    local BINARY="$APP/Contents/MacOS/Quickbar"
-    if [ -e "$BINARY" ] && [ -n "$(lsof -a -c Quickbar -t -- "$BINARY" 2>/dev/null)" ]; then
-        echo "error: Quickbar is running from $PWD/$APP. Quit it first: type \"settings\" in the bar, then Quit Quickbar." >&2
+    local BINARY="$APP/Contents/MacOS/Glint"
+    if [ -e "$BINARY" ] && [ -n "$(lsof -a -c Glint -t -- "$BINARY" 2>/dev/null)" ]; then
+        echo "error: Glint is running from $PWD/$APP. Quit it first: type \"settings\" in the bar, then Quit Glint." >&2
         exit 1
     fi
 }
 refuse_if_running
 
-swift build --disable-keychain -c release --package-path . --product Quickbar
+swift build --disable-keychain -c release --package-path . --product Glint
 BIN=$(swift build --disable-keychain -c release --package-path . --show-bin-path)
 # It can have been opened during the build.
 refuse_if_running
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
-cp "$BIN/Quickbar" "$APP/Contents/MacOS/Quickbar"
+cp "$BIN/Glint" "$APP/Contents/MacOS/Glint"
 # The debug symbols name every source file with its full path, which "strings" does not show.
-strip -S "$APP/Contents/MacOS/Quickbar"
+strip -S "$APP/Contents/MacOS/Glint"
 
 for BUNDLE in "$BIN"/*.bundle; do
     [ -e "$BUNDLE" ] || continue
@@ -99,8 +99,8 @@ done
 
 # Without them the app stops at launch.
 for NAME in emoji.json places.txt; do
-    [ -s "$APP/Contents/Resources/Quickbar_QuickbarCore.bundle/Contents/Resources/$NAME" ] \
-        || fail "the build has no $NAME in Quickbar_QuickbarCore.bundle."
+    [ -s "$APP/Contents/Resources/Glint_GlintCore.bundle/Contents/Resources/$NAME" ] \
+        || fail "the build has no $NAME in Glint_GlintCore.bundle."
 done
 
 cp Resources/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
@@ -110,9 +110,9 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <key>CFBundleIdentifier</key><string>page.abrar.quickbar</string>
-    <key>CFBundleName</key><string>Quickbar</string>
-    <key>CFBundleExecutable</key><string>Quickbar</string>
+    <key>CFBundleIdentifier</key><string>page.abrar.glint</string>
+    <key>CFBundleName</key><string>Glint</string>
+    <key>CFBundleExecutable</key><string>Glint</string>
     <key>CFBundleIconFile</key><string>AppIcon</string>
     <key>CFBundlePackageType</key><string>APPL</string>
     <key>CFBundleShortVersionString</key><string>$VERSION</string>
@@ -120,7 +120,7 @@ cat > "$APP/Contents/Info.plist" <<PLIST
     <key>LSMinimumSystemVersion</key><string>27.0</string>
     <key>LSUIElement</key><true/>
     <key>NSAppleEventsUsageDescription</key>
-    <string>Quickbar asks Finder to show info windows and empty the Trash.</string>
+    <string>Glint asks Finder to show info windows and empty the Trash.</string>
 </dict>
 </plist>
 PLIST
@@ -132,7 +132,7 @@ done
 
 # The hardened runtime keeps other programs from loading code into the app, which could then read the clipboard history
 # and press keys. Its only exception is asking Finder.
-codesign --force --timestamp=none --options runtime --entitlements Resources/Quickbar.entitlements \
+codesign --force --timestamp=none --options runtime --entitlements Resources/Glint.entitlements \
     --sign "$IDENTITY" "$APP"
 codesign --verify --strict --deep "$APP"
 SIGNATURE=$(codesign -d --verbose=2 "$APP" 2>&1)
@@ -141,8 +141,8 @@ grep -qE '^CodeDirectory .*flags=0x[0-9a-f]+\(([a-z-]+,)*runtime[,)]' <<<"$SIGNA
 RIGHTS=$(codesign -d --entitlements - --xml "$APP" 2>/dev/null | plutil -convert json -o - -) || RIGHTS=unreadable
 # Exactly this one. Above all no get-task-allow, which lets every program take over the app.
 [ "$RIGHTS" = '{"com.apple.security.automation.apple-events":true}' ] \
-    || fail "the app has other entitlements than Resources/Quickbar.entitlements: $RIGHTS"
+    || fail "the app has other entitlements than Resources/Glint.entitlements: $RIGHTS"
 echo "Built $APP"
 if $IS_ADHOC; then
-    echo "Signed ad hoc: macOS will ask for Quickbar's permissions again after every build."
+    echo "Signed ad hoc: macOS will ask for Glint's permissions again after every build."
 fi

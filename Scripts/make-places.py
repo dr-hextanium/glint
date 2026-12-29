@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes Sources/QuickbarCore/Resources/places.txt from GeoNames data. Run by hand to refresh it.
+"""Writes Sources/GlintCore/Resources/places.txt from GeoNames data. Run by hand to refresh it.
 
 Usage: make-places.py [-v] [DIRECTORY], with cities15000.zip, countryInfo.txt, admin1CodesASCII.txt and admin2Codes.txt
 already in it, else they are downloaded. With -v it also prints the names that are left out.
@@ -32,7 +32,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 GEONAMES = "https://download.geonames.org/export/dump"
-OUTPUT = Path(__file__).resolve().parent.parent / "Sources/QuickbarCore/Resources/places.txt"
+OUTPUT = Path(__file__).resolve().parent.parent / "Sources/GlintCore/Resources/places.txt"
 SOURCE = ("GeoNames cities15000, countryInfo and admin codes, https://www.geonames.org, changed: selected and "
           "shortened. "
           "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/")

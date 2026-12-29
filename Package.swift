@@ -2,20 +2,20 @@
 import PackageDescription
 
 let package = Package(
-    name: "Quickbar",
+    name: "Glint",
     platforms: [.macOS("27.0")],
     targets: [
         .target(
-            name: "QuickbarCore",
+            name: "GlintCore",
             resources: [.copy("Resources/emoji.json"), .copy("Resources/places.txt")]
         ),
-        .executableTarget(name: "Quickbar", dependencies: ["QuickbarCore"]),
+        .executableTarget(name: "Glint", dependencies: ["GlintCore"]),
         .testTarget(
-            name: "QuickbarCoreTests",
-            dependencies: ["QuickbarCore"],
+            name: "GlintCoreTests",
+            dependencies: ["GlintCore"],
             resources: [.copy("Fixtures")]
         ),
-        .testTarget(name: "QuickbarTests", dependencies: ["Quickbar"]),
+        .testTarget(name: "GlintTests", dependencies: ["Glint"]),
     ],
     swiftLanguageModes: [.v6]
 )

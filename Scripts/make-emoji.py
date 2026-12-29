@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes Sources/QuickbarCore/Resources/emoji.json from Unicode data. Run by hand after raising a version below.
+"""Writes Sources/GlintCore/Resources/emoji.json from Unicode data. Run by hand after raising a version below.
 
 emoji-test.txt gives the order and the fully qualified forms, the CLDR English annotations give names and keywords.
 Raise the versions only to what the emoji font of the oldest supported macOS can draw.
@@ -27,7 +27,7 @@ SHA256 = {
     ANNOTATIONS: "f22083cb86dffb63a643d5bacb5d9899f82d2fa5d388ad4f3aed72184acef505",
     DERIVED_ANNOTATIONS: "15c9457afa703a32dcc78d54626418a91e820fe0ddd67b7d491c4c4d9f5846ab",
 }
-OUTPUT = Path(__file__).resolve().parent.parent / "Sources/QuickbarCore/Resources/emoji.json"
+OUTPUT = Path(__file__).resolve().parent.parent / "Sources/GlintCore/Resources/emoji.json"
 
 SKIN_TONES = {chr(code) for code in range(0x1F3FB, 0x1F400)}
 VARIATION = "\ufe0f"

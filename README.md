@@ -1,4 +1,4 @@
-# quickbar
+# glint
 
 a fast, minimal launcher for macOS. apps, clipboard history, a calculator that does units and rpn, and emoji, in one bar.
 
@@ -34,7 +34,7 @@ if the calculator is not sure what you mean, it says nothing instead of guessing
 | cmd+k | all actions |
 | cmd+, | settings, and quit |
 
-both shortcuts can be changed in settings. cmd+shift+v replaces "paste without formatting" in other apps while quickbar runs.
+both shortcuts can be changed in settings. cmd+shift+v replaces "paste without formatting" in other apps while glint runs.
 
 ## rpn
 
@@ -49,11 +49,11 @@ type `rpn` and press enter to turn on rpn mode. it tries postfix first and shows
 needs macOS 27, apple silicon and xcode 27.
 
 ```sh
-git clone https://github.com/dr-hextanium/quickbar.git
-cd quickbar
+git clone https://github.com/dr-hextanium/glint.git
+cd glint
 ./build.sh          # or ./build.sh --adhoc without a signing certificate
 ./install.sh
-open /Applications/Quickbar.app
+open /Applications/Glint.app
 ```
 
 nothing appears when it opens. press option+space.
@@ -65,7 +65,7 @@ with `--adhoc`, macOS asks for the permissions again after every build.
 each one is asked for when it is first needed.
 
 - **clipboard**: to record what you copy. nothing is recorded before you allow it.
-- **accessibility**: to paste into the app you came from. without it, quickbar only copies.
+- **accessibility**: to paste into the app you came from. without it, glint only copies.
 - **finder**: to empty the trash and show info windows.
 
 ## privacy
@@ -90,7 +90,7 @@ p95 on an m4, release build, from the key event to the finished frame:
 
 the slowest of three runs on the 27th, and of two on the 28th while other apps kept about 5 of the 10 cores busy. the limits are set so that a busy mac meets them too.
 
-measure it on your mac: quit quickbar, then, in the project folder, run `/Applications/Quickbar.app/Contents/MacOS/Quickbar --bench`. it takes over the screen for about a minute.
+measure it on your mac: quit glint, then, in the project folder, run `/Applications/Glint.app/Contents/MacOS/Glint --bench`. it takes over the screen for about a minute.
 
 ## development
 

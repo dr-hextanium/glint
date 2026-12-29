@@ -1,18 +1,18 @@
 # Third-party data
 
-Quickbar contains no third-party code. It contains data from these sources.
+Glint contains no third-party code. It contains data from these sources.
 
 ## GeoNames
 
-`Sources/QuickbarCore/Resources/places.txt` is made from the files `cities15000`, `countryInfo`, `admin1CodesASCII` and `admin2Codes` of [GeoNames](https://www.geonames.org), licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). The data was changed: places were selected, names shortened, and everything but names, regions and time zones left out. `Scripts/make-places.py` shows how. It comes without any warranty.
+`Sources/GlintCore/Resources/places.txt` is made from the files `cities15000`, `countryInfo`, `admin1CodesASCII` and `admin2Codes` of [GeoNames](https://www.geonames.org), licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). The data was changed: places were selected, names shortened, and everything but names, regions and time zones left out. `Scripts/make-places.py` shows how. It comes without any warranty.
 
 ## European Central Bank
 
-`Tests/QuickbarCoreTests/Fixtures/eurofxref-daily.xml` holds euro foreign exchange reference rates. Source: [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/). The app downloads the current rates from there once a day. They are for information only.
+`Tests/GlintCoreTests/Fixtures/eurofxref-daily.xml` holds euro foreign exchange reference rates. Source: [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/). The app downloads the current rates from there once a day. They are for information only.
 
 ## Unicode
 
-`Sources/QuickbarCore/Resources/emoji.json` is made from Unicode's `emoji-test.txt` and the English annotations of Unicode CLDR, with `Scripts/make-emoji.py`, under this license:
+`Sources/GlintCore/Resources/emoji.json` is made from Unicode's `emoji-test.txt` and the English annotations of Unicode CLDR, with `Scripts/make-emoji.py`, under this license:
 
 ```
 UNICODE LICENSE V3

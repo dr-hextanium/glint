@@ -6,10 +6,10 @@ cd "$(dirname "$0")/.."
 
 ROOT=$(mktemp -d)
 trap 'rm -rf "$ROOT"' EXIT
-mkdir -p "$ROOT/bin" "$ROOT/products/Quickbar_QuickbarCore.bundle/Contents/Resources"
+mkdir -p "$ROOT/bin" "$ROOT/products/Glint_GlintCore.bundle/Contents/Resources"
 cp -R build.sh VERSION Resources "$ROOT/"
-cp /usr/bin/true "$ROOT/products/Quickbar"
-DATA="$ROOT/products/Quickbar_QuickbarCore.bundle/Contents/Resources"
+cp /usr/bin/true "$ROOT/products/Glint"
+DATA="$ROOT/products/Glint_GlintCore.bundle/Contents/Resources"
 for NAME in emoji.json places.txt; do echo x > "$DATA/$NAME"; done
 
 ONE=1111111111111111111111111111111111111111
@@ -53,7 +53,7 @@ plutil -insert 'com\.apple\.security\.get-task-allow' -bool true "$ROOT/debug.pl
 
 FAILED=0
 WEAKEN=
-APP="$ROOT/build/Quickbar.app"
+APP="$ROOT/build/Glint.app"
 
 build() { # the identities, then the arguments of build.sh
     local FOUND=$1
@@ -140,9 +140,9 @@ for NAME in emoji.json places.txt; do
     gone "no $NAME"
     mv "$ROOT/kept" "$DATA/$NAME"
 done
-mv "$ROOT/products/Quickbar_QuickbarCore.bundle" "$ROOT/kept"
+mv "$ROOT/products/Glint_GlintCore.bundle" "$ROOT/kept"
 refuses "no bundle" "emoji.json" "$LINE1"
-mv "$ROOT/kept" "$ROOT/products/Quickbar_QuickbarCore.bundle"
+mv "$ROOT/kept" "$ROOT/products/Glint_GlintCore.bundle"
 
 echo "/Users/somebody/secret" >> "$DATA/places.txt"
 refuses "a home path" "/Users/" "$LINE1"

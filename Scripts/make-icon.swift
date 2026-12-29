@@ -64,7 +64,7 @@ func write(_ image: CGImage, to file: URL) {
 
 let files = FileManager.default
 let output = CommandLine.arguments.count > 1 ? URL(filePath: CommandLine.arguments[1]) : files.temporaryDirectory
-let set = output.appending(path: "quickbar-\(UUID().uuidString).iconset")
+let set = output.appending(path: "glint-\(UUID().uuidString).iconset")
 try files.createDirectory(at: set, withIntermediateDirectories: true)
 for points in [16, 32, 128, 256, 512] {
     write(drawIcon(points), to: set.appending(path: "icon_\(points)x\(points).png"))

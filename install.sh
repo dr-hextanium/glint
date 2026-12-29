@@ -1,13 +1,13 @@
 #!/bin/bash
-# Copies build/Quickbar.app to /Applications. Run ./build.sh first.
+# Copies build/Glint.app to /Applications. Run ./build.sh first.
 set -euo pipefail
 cd "$(dirname "$0")"
 
-SOURCE=build/Quickbar.app
-TARGET=/Applications/Quickbar.app
+SOURCE=build/Glint.app
+TARGET=/Applications/Glint.app
 # Beside the target, so that the old app goes only when a good copy is there.
-NEW=/Applications/.Quickbar-new.app
-OLD=/Applications/.Quickbar-old.app
+NEW=/Applications/.Glint-new.app
+OLD=/Applications/.Glint-old.app
 
 # True after this run put its copy in a place that was empty.
 IS_FIRST=false
@@ -20,8 +20,8 @@ is_good() { codesign --verify --strict --deep "$1" 2>/dev/null; }
 is_ours() {
     local FOUND
     FOUND=$(plutil -extract CFBundleIdentifier raw "$1/Contents/Info.plist" 2>/dev/null) || FOUND=none
-    [ "$FOUND" = page.abrar.quickbar ] && return
-    echo "error: $1 is not this Quickbar (its identifier is $FOUND). Nothing was changed. Move it away first." >&2
+    [ "$FOUND" = page.abrar.glint ] && return
+    echo "error: $1 is not this Glint (its identifier is $FOUND). Nothing was changed. Move it away first." >&2
     return 1
 }
 
@@ -65,8 +65,8 @@ if [ ! -d "$SOURCE" ]; then
 fi
 
 refuse_if_running() {
-    if pgrep -x Quickbar >/dev/null; then
-        echo "error: Quickbar is running. Quit it first: type \"settings\" in the bar, then Quit Quickbar." >&2
+    if pgrep -x Glint >/dev/null; then
+        echo "error: Glint is running. Quit it first: type \"settings\" in the bar, then Quit Glint." >&2
         exit 1
     fi
 }
